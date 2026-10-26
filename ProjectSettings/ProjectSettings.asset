@@ -971,11 +971,11 @@ PlayerSettings:
   activeInputHandler: 1
   windowsGamepadBackendHint: 0
   enableDirectStorage: 0
-  cloudProjectId: 54f0dd49-00af-4afe-92e3-47a0b0c6730a
+  cloudProjectId: 03664d0c-ceb2-4a88-921c-28b6c5846547
   framebufferDepthMemorylessMode: 0
   qualitySettingsNames: []
   projectName: NinJam
-  organizationId: unity-pipeline
+  organizationId: 38d1f3c8-df80-450e-0000-034009e04038
   cloudEnabled: 0
   legacyClampBlendShapeWeights: 0
   hmiLoadingImage: {fileID: 0}
