@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "Shaders/GravelsPixelDepthOffset_Shader.shader",
+    "assetName": "GravelsPixelDepthOffset_Shader",
+    "assetId": "69695fdf1e04ce330596068d",
+    "datasetId": "580d2aa0-7da1-4782-8780-5ee11b944505",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "bd7e2388-afc6-492a-8c4e-3ba9dbb626ca",
+    "sequenceNumber": 1,
+    "updated": "2026-01-15T21:45:09.9120000Z",
+    "timestamp": 1766421756,
+    "checksum": "d5c45dd0c325ce56e41ecae021a0ac96",
+    "metaFileChecksum": "ff195c85071a77a6d8fa68d2b2fca73d",
+    "metaFileTimestamp": 1766421756,
+    "unityGUID": "aa9f7f2ad42377c4aba6b1b0c6e4e810"
+}

@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "Art/Architecture/Prefabs/Gate_400_02_Prefab.prefab",
+    "assetName": "Gate_400_02_Prefab",
+    "assetId": "69837ef8de7565c1c795fbd8",
+    "datasetId": "6627b25a-5012-4a2d-8b12-de19813f9915",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "c3c3e17b-3876-4f99-b981-889d3c52a0c1",
+    "sequenceNumber": 1,
+    "updated": "2026-02-04T17:16:53.7390000Z",
+    "timestamp": 1766421756,
+    "checksum": "004412a05439cf2d6eed8f61f1b7911e",
+    "metaFileChecksum": "ecaa10ffe6a8c94723a948cad531076c",
+    "metaFileTimestamp": 1766421756,
+    "unityGUID": "27f7958bddd3aa84ea556d617c1e41bf"
+}

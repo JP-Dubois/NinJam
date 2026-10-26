@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "Art/Architecture/Prefabs/Door_100x200_01_Prefab.prefab",
+    "assetName": "Door_100x200_01_Prefab",
+    "assetId": "69837ef70f0aa7d180c42f14",
+    "datasetId": "543feb71-6f00-44b4-9b1a-8ab0384d1c2f",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "03c8d848-8172-45b6-9198-3479f3b00b3c",
+    "sequenceNumber": 1,
+    "updated": "2026-02-04T17:16:51.1120000Z",
+    "timestamp": 1766421756,
+    "checksum": "53e9543cba29bbd8ab33834ebabb22e2",
+    "metaFileChecksum": "67b1dacc41e5aa3096ab624a5efafdff",
+    "metaFileTimestamp": 1766421756,
+    "unityGUID": "572d8ebb9b969794a8313bab2f18f169"
+}

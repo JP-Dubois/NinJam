@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "Art/Props/Textures/LanternSet_01_T_Mask.png",
+    "assetName": "LanternSet_01_T_Mask",
+    "assetId": "6983a9f60f0aa7d180c431d5",
+    "datasetId": "737dd6d6-3179-4c63-8fe0-50d873ea5b12",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "3ce67bd3-022a-46f2-b5c9-7e4a96df97cd",
+    "sequenceNumber": 2,
+    "updated": "2026-02-24T20:01:43.8220000Z",
+    "timestamp": 1771964527,
+    "checksum": "1a7e1bae2c9623688e20157005967175",
+    "metaFileChecksum": "53f2a4f669bcfa8cd4672d02f011f94b",
+    "metaFileTimestamp": 1771964527,
+    "unityGUID": "9cb435e566a5c464fb40bd23b0d86589"
+}

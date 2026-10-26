@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "Art/Vegetation/Textures/BambooBark_T_Mask.png",
+    "assetName": "BambooBark_T_Mask",
+    "assetId": "6995feb65460d991897a1b46",
+    "datasetId": "3023c99d-122d-4fe2-8821-349da4f7b5b3",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "3553215d-860c-4871-9c54-149d6295f410",
+    "sequenceNumber": 1,
+    "updated": "2026-02-18T18:02:39.7050000Z",
+    "timestamp": 1766421756,
+    "checksum": "29c72d8b36e199f946530258d5a3979c",
+    "metaFileChecksum": "d89d8097e84a80df273822ea3cb36682",
+    "metaFileTimestamp": 1766421756,
+    "unityGUID": "c1e6e71fdb070a44ea463c2595a85ba0"
+}

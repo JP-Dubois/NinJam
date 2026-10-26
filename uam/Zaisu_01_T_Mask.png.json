@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "Zaisu_01_T_Mask.png",
+    "assetName": "Zaisu_01_T_Mask",
+    "assetId": "6983a9f6de7565c1c795fe8c",
+    "datasetId": "20bbea14-8269-4fba-ab2e-df4dd27b93cd",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "5433442b-951c-4e66-a58d-34301cb7cf48",
+    "sequenceNumber": 1,
+    "updated": "2026-02-04T20:20:15.5260000Z",
+    "timestamp": 1766421756,
+    "checksum": "4590fe62e6e89b2822ae5edcb7682061",
+    "metaFileChecksum": "5c7f0984b4fc0cdef7519fc0ca09f87b",
+    "metaFileTimestamp": 1766421756,
+    "unityGUID": "1ba30b0e4e4f0544da393bb923a6abee"
+}

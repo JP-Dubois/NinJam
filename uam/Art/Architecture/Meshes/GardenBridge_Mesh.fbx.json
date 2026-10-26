@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "Art/Architecture/Meshes/GardenBridge_Mesh.fbx",
+    "assetName": "GardenBridge_Mesh",
+    "assetId": "697908042b4c2868d586ddbd",
+    "datasetId": "0a179be0-ea5b-405f-a3c2-2c87b4bc1d80",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "b34b2358-64c0-4236-92a1-e90fcdae9d7c",
+    "sequenceNumber": 1,
+    "updated": "2026-01-27T18:48:18.7710000Z",
+    "timestamp": 1766421756,
+    "checksum": "3c869c06664c33af445c8d71df691224",
+    "metaFileChecksum": "f03cd6c30a826db4a310b4eb66d18d61",
+    "metaFileTimestamp": 1766421756,
+    "unityGUID": "d012c8ad5357f3945b2130f4bb6ec56e"
+}

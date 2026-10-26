@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "Art/Vegetation/Prefabs/Wisteria_Vine_Wall.prefab",
+    "assetName": "Wisteria_Vine_Wall",
+    "assetId": "6996097430291937651c80ab",
+    "datasetId": "cae8581f-1f4e-4f0a-aae1-16397aee7867",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "0c369311-21b8-4cdf-badf-3b05220bf916",
+    "sequenceNumber": 1,
+    "updated": "2026-02-18T18:48:30.7540000Z",
+    "timestamp": 1766421756,
+    "checksum": "3d2c3fd8de8759882353e904515330d9",
+    "metaFileChecksum": "b78f0037df681acae473c606608e3564",
+    "metaFileTimestamp": 1766421756,
+    "unityGUID": "926c1be7de4c96f418318c70b257eed6"
+}

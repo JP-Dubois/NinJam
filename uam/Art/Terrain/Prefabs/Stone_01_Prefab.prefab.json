@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "Art/Terrain/Prefabs/Stone_01_Prefab.prefab",
+    "assetName": "Stone_01_Prefab",
+    "assetId": "6995f6134d7d76525b18d010",
+    "datasetId": "6efbcd59-c547-45ac-917b-75c8ac4be328",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "c6d3565b-6759-4bea-b04e-cbe159c6bd4d",
+    "sequenceNumber": 1,
+    "updated": "2026-02-18T17:27:29.1710000Z",
+    "timestamp": 1766421756,
+    "checksum": "57ccf62eaa0aea9ca55a287771eb830c",
+    "metaFileChecksum": "a191321b1eb398d8dae05d991797a29b",
+    "metaFileTimestamp": 1766421756,
+    "unityGUID": "807dc73446a87e247a646274d8fef440"
+}

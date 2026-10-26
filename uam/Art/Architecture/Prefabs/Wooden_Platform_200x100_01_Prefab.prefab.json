@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "Art/Architecture/Prefabs/Wooden_Platform_200x100_01_Prefab.prefab",
+    "assetName": "Wooden_Platform_200x100_01_Prefab",
+    "assetId": "69837efa480487d30358a775",
+    "datasetId": "232ce069-86ef-4040-9d86-4dd03a94d597",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "a5dd4d0f-ebeb-4e6d-a124-136163ba00b3",
+    "sequenceNumber": 1,
+    "updated": "2026-02-04T17:17:03.0190000Z",
+    "timestamp": 1766421756,
+    "checksum": "b921103f97cfba9b1f5ea5a2f16103b6",
+    "metaFileChecksum": "6a6652c4eade511612ef84ebc1958e29",
+    "metaFileTimestamp": 1766421756,
+    "unityGUID": "c94dc021e35ea1447bc2c2334c7a9652"
+}

@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "Settings/GardenGrass_LightmapParameter.giparams",
+    "assetName": "GardenGrass_LightmapParameter",
+    "assetId": "6995f61330291937651c7f08",
+    "datasetId": "aea8360b-8d55-409c-91ab-73fa5a412e35",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "6d1df14b-7c51-47e3-9032-b43e639bb76d",
+    "sequenceNumber": 1,
+    "updated": "2026-02-18T17:27:26.0730000Z",
+    "timestamp": 1766421756,
+    "checksum": "7f0b8a8c9fbe70865b198af80e628b03",
+    "metaFileChecksum": "f8906370a5a5185b08a6843816ac9a9b",
+    "metaFileTimestamp": 1766421756,
+    "unityGUID": "1db0d893e15b0a941937c30d1ced0cf2"
+}

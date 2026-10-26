@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "Art/Vegetation/Textures/CherryTree_01_T_N.png",
+    "assetName": "CherryTree_01_T_N",
+    "assetId": "6995feb64d7d76525b18d069",
+    "datasetId": "83c017c5-4005-4626-9599-9a0ed7546595",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "ff5cc490-7957-40d3-a6bf-082637a9d5cc",
+    "sequenceNumber": 1,
+    "updated": "2026-02-18T18:02:43.4660000Z",
+    "timestamp": 1766421756,
+    "checksum": "555524bc3a8064816de001b50170a32f",
+    "metaFileChecksum": "76efb13b4819bb254554d243856bc41b",
+    "metaFileTimestamp": 1766421756,
+    "unityGUID": "25562d5354a49ca49acb8046ac2d1f35"
+}

@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "Art/Architecture/Meshes/Door_100x200_01_WashiLight_Mesh.fbx",
+    "assetName": "Door_100x200_01_WashiLight_Mesh",
+    "assetId": "6973a081982e84fc6ec6a967",
+    "datasetId": "59604759-e4ca-4e26-8bd4-0288dbc7ac12",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "d2114252-5157-4532-b801-3515726108a8",
+    "sequenceNumber": 1,
+    "updated": "2026-01-23T16:23:41.2150000Z",
+    "timestamp": 1766421756,
+    "checksum": "92aeceee839e128c4cd057c142bef90d",
+    "metaFileChecksum": "32d32a676c3811105e7037aa84bbd76b",
+    "metaFileTimestamp": 1766421756,
+    "unityGUID": "28e1f0f95b2c79947a70909d27fa8b13"
+}

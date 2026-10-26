@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "PictureScroll_01_T_N.png",
+    "assetName": "PictureScroll_01_T_N",
+    "assetId": "6983a9f8de7565c1c795feac",
+    "datasetId": "cd8a27af-6d94-460d-9a30-6a08b2790bea",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "0054d20c-1200-425b-a1ec-b30461b810c8",
+    "sequenceNumber": 1,
+    "updated": "2026-02-04T20:20:24.7810000Z",
+    "timestamp": 1766421756,
+    "checksum": "c5b29dde60afd8133946696d620d52bc",
+    "metaFileChecksum": "7213ecb8505aacd172fa73a5d59de5ef",
+    "metaFileTimestamp": 1766421756,
+    "unityGUID": "a927b67b261ac5e48a3b07d5f4ee904b"
+}

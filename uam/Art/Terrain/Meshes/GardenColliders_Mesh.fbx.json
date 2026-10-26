@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "Art/Terrain/Meshes/GardenColliders_Mesh.fbx",
+    "assetName": "GardenColliders_Mesh",
+    "assetId": "6994b9720b1bef094bfe199a",
+    "datasetId": "c779cef0-4e0d-4bbc-9cf1-0c908224b34a",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "bb342cd8-505e-4548-b4d5-a09093adcb64",
+    "sequenceNumber": 1,
+    "updated": "2026-02-17T18:54:53.7150000Z",
+    "timestamp": 1766421756,
+    "checksum": "14ac2f8ef1b7d5a355d1bf06c4a4aed3",
+    "metaFileChecksum": "27a0a6e56ef0b4140ff5df3901bb152c",
+    "metaFileTimestamp": 1766421756,
+    "unityGUID": "4cdef5a5efbf11540b711808ffd65d12"
+}

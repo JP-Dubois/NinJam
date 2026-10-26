@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "Art/Architecture/Prefabs/Ceiling_600x600_01_Prefab.prefab",
+    "assetName": "Ceiling_600x600_01_Prefab",
+    "assetId": "69837ef70f0aa7d180c42f10",
+    "datasetId": "6d23e15e-d4a7-45c4-8dda-6d3c2a18c652",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "18433019-7b7e-40ce-91de-fb3b22aa6b1a",
+    "sequenceNumber": 1,
+    "updated": "2026-02-04T17:16:49.5720000Z",
+    "timestamp": 1766421756,
+    "checksum": "bad22fb676346fec4a303632f24a2f6c",
+    "metaFileChecksum": "c359a1209f661bfde7dbc8b058a9ad47",
+    "metaFileTimestamp": 1766421756,
+    "unityGUID": "6e5bd4b683494004d9336e90223661b5"
+}

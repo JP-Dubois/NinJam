@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "Art/Architecture/Textures/Window_01_T_N.png",
+    "assetName": "Window_01_T_N",
+    "assetId": "696960626657f87cfa3c3534",
+    "datasetId": "c6aec6bb-dbb4-47ae-b549-b701b86bfcc2",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "9dc4b987-b328-4245-9b62-7472877e6888",
+    "sequenceNumber": 1,
+    "updated": "2026-01-15T21:47:33.7370000Z",
+    "timestamp": 1766421756,
+    "checksum": "71f4db71495f46ce808f3ba2b8613366",
+    "metaFileChecksum": "5d550cd945b6024450677b51fee01a61",
+    "metaFileTimestamp": 1766421756,
+    "unityGUID": "f4acb71c2cda0ad418ab4f74c18389f8"
+}

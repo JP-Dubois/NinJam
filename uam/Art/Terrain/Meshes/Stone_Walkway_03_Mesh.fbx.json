@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "Art/Terrain/Meshes/Stone_Walkway_03_Mesh.fbx",
+    "assetName": "Stone_Walkway_03_Mesh",
+    "assetId": "6994b9713b3d502a72a17c49",
+    "datasetId": "b2b60b1d-06f0-48e4-85af-4b560cc13d8a",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "d1f6df81-edb1-4ae4-b53c-51a5d520fa71",
+    "sequenceNumber": 1,
+    "updated": "2026-02-17T18:54:51.6420000Z",
+    "timestamp": 1766421756,
+    "checksum": "cbe20342d512ed6fd778c9e6c63483f0",
+    "metaFileChecksum": "2921c30a9b385b089881abefef760b85",
+    "metaFileTimestamp": 1766421756,
+    "unityGUID": "8694e03786ace84448d95abe2c203df9"
+}

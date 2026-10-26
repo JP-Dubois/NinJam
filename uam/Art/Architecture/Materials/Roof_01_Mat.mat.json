@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "Art/Architecture/Materials/Roof_01_Mat.mat",
+    "assetName": "Roof_01_Mat",
+    "assetId": "696960883a43c3d7d39b4685",
+    "datasetId": "39b2570d-acf8-4539-9b9f-1fcfb67a2497",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "9e7b189e-d0b9-416a-a7cc-937dd3e144b2",
+    "sequenceNumber": 1,
+    "updated": "2026-01-15T21:47:59.0380000Z",
+    "timestamp": 1766421756,
+    "checksum": "1ca161891f8f387c9771de0f11a030f1",
+    "metaFileChecksum": "675cb4dcc045754e1fcc8f28cc456b27",
+    "metaFileTimestamp": 1766421756,
+    "unityGUID": "e3bea24992ea32e48a661cd51ef54462"
+}

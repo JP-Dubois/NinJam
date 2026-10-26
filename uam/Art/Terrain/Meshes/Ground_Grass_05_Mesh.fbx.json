@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "Art/Terrain/Meshes/Ground_Grass_05_Mesh.fbx",
+    "assetName": "Ground_Grass_05_Mesh",
+    "assetId": "6994b9715225eb916c5a2e5c",
+    "datasetId": "5378c63a-2599-4bef-bd15-8dd59ffd9407",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "43985142-26aa-4bcd-98a9-9bddd3774132",
+    "sequenceNumber": 1,
+    "updated": "2026-02-17T18:54:51.9660000Z",
+    "timestamp": 1766421756,
+    "checksum": "8f029695d357bfe3240a156f4ef6c567",
+    "metaFileChecksum": "ec6d1f135fae247f29f844b4a74118d8",
+    "metaFileTimestamp": 1766421756,
+    "unityGUID": "663c6fc593419f248a126184e8954b0f"
+}

@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "Cushions_01_T_Mask.png",
+    "assetName": "Cushions_01_T_Mask",
+    "assetId": "6983a9f6062620cbc326c8db",
+    "datasetId": "dd86054a-7324-4216-8b24-3005b966921c",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "6de83e8c-78d0-44f8-a259-4560c0d54a99",
+    "sequenceNumber": 1,
+    "updated": "2026-02-04T20:20:14.1040000Z",
+    "timestamp": 1766421756,
+    "checksum": "78d7817a2b7d93ee1ec0c62840874188",
+    "metaFileChecksum": "823ce010e344ec19b5d5606a08d88c82",
+    "metaFileTimestamp": 1766421756,
+    "unityGUID": "dd9d14d843529454aa726f6f011ae5a2"
+}

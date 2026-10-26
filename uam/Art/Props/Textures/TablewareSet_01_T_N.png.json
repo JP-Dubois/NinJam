@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "TablewareSet_01_T_N.png",
+    "assetName": "TablewareSet_01_T_N",
+    "assetId": "6983a9f63915a9d1f38f1d5d",
+    "datasetId": "fb809a5e-c34c-4a63-a0fc-90566827cdd3",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "27468a40-51df-4a4d-a327-173dda30376c",
+    "sequenceNumber": 1,
+    "updated": "2026-02-04T20:20:20.3020000Z",
+    "timestamp": 1766421756,
+    "checksum": "d207cb85accc3b9e41aa645d3f4e626a",
+    "metaFileChecksum": "ffbc7476f39950df3e2822bd7c286620",
+    "metaFileTimestamp": 1766421756,
+    "unityGUID": "10c337cce69d6c746ab3e5313ff22709"
+}

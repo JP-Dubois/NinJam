@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "Art/Terrain/Materials/WaterPlane_Mat.mat",
+    "assetName": "WaterPlane_Mat",
+    "assetId": "699486e1c97570ecaf1e25ac",
+    "datasetId": "c3557f64-df79-4c8f-966a-618757bce115",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "5aa4b768-6be4-474d-a256-5bf933caea9d",
+    "sequenceNumber": 1,
+    "updated": "2026-02-17T15:19:14.6850000Z",
+    "timestamp": 1766421756,
+    "checksum": "1ef10adc6b35fc93ec8932f1dbfa4815",
+    "metaFileChecksum": "2ebcdbcdd8d06114b4f551c58ae0c42e",
+    "metaFileTimestamp": 1766421756,
+    "unityGUID": "47230054d18ac1f47ba8232c28373d9f"
+}

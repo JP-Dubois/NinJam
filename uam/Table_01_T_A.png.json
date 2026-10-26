@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "Table_01_T_A.png",
+    "assetName": "Table_01_T_A",
+    "assetId": "6983a9f6de7565c1c795fe7c",
+    "datasetId": "916bd915-1d86-4bad-b192-f49b01f8867a",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "7946bdac-c8fc-4404-a45b-e3704bd50075",
+    "sequenceNumber": 1,
+    "updated": "2026-02-04T20:20:14.3210000Z",
+    "timestamp": 1766421756,
+    "checksum": "7e454fcea9da3a7d20b0a57f675e550a",
+    "metaFileChecksum": "8f516a1fb0082be2a60dca38ab8972d4",
+    "metaFileTimestamp": 1766421756,
+    "unityGUID": "91c6074a2fcb46f4ab0b047b6ec555f8"
+}

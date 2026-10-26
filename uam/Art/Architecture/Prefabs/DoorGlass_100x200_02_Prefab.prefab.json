@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "Art/Architecture/Prefabs/DoorGlass_100x200_02_Prefab.prefab",
+    "assetName": "DoorGlass_100x200_02_Prefab",
+    "assetId": "69837ef88504196f74fac982",
+    "datasetId": "76d1f180-d008-4b59-b721-7685b19b299d",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "47a8785b-9e9b-4eae-aca3-abd05186a8f4",
+    "sequenceNumber": 1,
+    "updated": "2026-02-04T17:16:53.5170000Z",
+    "timestamp": 1766421756,
+    "checksum": "ccb2d437c5396a4439b4a231f30f95ef",
+    "metaFileChecksum": "789e199ef210e8c0fc8be67145f7a9d5",
+    "metaFileTimestamp": 1766421756,
+    "unityGUID": "bd9e0ee4457fda4449cf43d2b827fbc6"
+}

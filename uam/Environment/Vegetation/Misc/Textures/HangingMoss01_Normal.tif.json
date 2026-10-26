@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "Environment/Vegetation/Misc/Textures/HangingMoss01_Normal.tif",
+    "assetName": "HangingMoss01_Normal.tif",
+    "assetId": "6937460ce17e252e640d01a6",
+    "datasetId": "c1bf31ed-6d3d-4e81-8edf-d57dcf0f4e3a",
+    "projectId": "7e0d8706-7e70-4089-8e13-46719a4c79b2",
+    "organizationId": "2475029114010",
+    "versionId": "910f4c18-5c0c-42ba-89fd-099fa4cbf1d2",
+    "sequenceNumber": 1,
+    "updated": "2025-12-08T21:49:55.4130000Z",
+    "timestamp": 1772042312,
+    "checksum": "7f23e9d7ddc8ae62a97246447303107e",
+    "metaFileChecksum": "579d751d82254add41b5a1fa673e26e6",
+    "metaFileTimestamp": 1772042313,
+    "unityGUID": "53f2211f15fc14a76ad17abf21f220cf"
+}

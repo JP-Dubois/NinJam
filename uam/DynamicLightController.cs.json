@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "DynamicLightController.cs",
+    "assetName": "DynamicLightController",
+    "assetId": "6989ff47771daef4cf4082d5",
+    "datasetId": "91682f7e-95bd-4294-bb58-7f419fa32112",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "d9f80d53-f5d7-4064-823b-af15f1e6e91d",
+    "sequenceNumber": 3,
+    "updated": "2026-03-19T12:15:14.3450000Z",
+    "timestamp": 1773922050,
+    "checksum": "e9613f39ddd7aea91d0b055d9824d92f",
+    "metaFileChecksum": "5bc0fd6e357dc9aa87baff85fb99666b",
+    "metaFileTimestamp": 1773922050,
+    "unityGUID": "a7ebd41ec252b8849b5fcacc7939876c"
+}

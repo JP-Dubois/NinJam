@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "Art/Architecture/Meshes/BambooStructure_Top_01_Mesh.fbx",
+    "assetName": "BambooStructure_Top_01_Mesh",
+    "assetId": "6973a081fc64d2b193e4fc2f",
+    "datasetId": "66335352-c88c-4ccf-a131-0b315c7bee28",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "a2e1580d-286e-44e5-9fec-a095886ae58f",
+    "sequenceNumber": 2,
+    "updated": "2026-02-04T17:16:48.2820000Z",
+    "timestamp": 1766421756,
+    "checksum": "0b3d9174281378e85d50341b934934dc",
+    "metaFileChecksum": "ea6dc2c107d6d215731db3d11d61329e",
+    "metaFileTimestamp": 1766421756,
+    "unityGUID": "7965277a90b409343a0c462fc6aba68b"
+}

@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "Art/Terrain/Textures/SmokePuff_T_A.png",
+    "assetName": "SmokePuff_T_A",
+    "assetId": "698df88bd272c09aa8c4d55c",
+    "datasetId": "1cbcee9f-847e-477e-93b7-ff7c4dfd6cc9",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "3c7c2a51-9ad0-4885-8d05-83c632cf1979",
+    "sequenceNumber": 1,
+    "updated": "2026-02-12T15:58:12.0840000Z",
+    "timestamp": 1766421756,
+    "checksum": "b9bfeed35400626a766235264176030a",
+    "metaFileChecksum": "e2fa2b8ead903dcf45a0ad08ee2c25e4",
+    "metaFileTimestamp": 1766421756,
+    "unityGUID": "c904f5c1f19e8fc42865cf6d70b4fcb6"
+}

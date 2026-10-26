@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "Art/Vegetation/Textures/GardenVegetation_T_Mask.png",
+    "assetName": "GardenVegetation_T_Mask",
+    "assetId": "6995feb61e5c67c8f3876057",
+    "datasetId": "b0a3ed2a-ffc1-46f1-b467-49dc1a3c18a1",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "99737af0-9cc2-4aa9-b02f-42550213a594",
+    "sequenceNumber": 1,
+    "updated": "2026-02-18T18:02:39.4010000Z",
+    "timestamp": 1766421756,
+    "checksum": "62784b85169842aa825ebe54d75f1e28",
+    "metaFileChecksum": "701bd35ba0b8365f7dd9bc949bd155b8",
+    "metaFileTimestamp": 1766421756,
+    "unityGUID": "c2111929bd214054e858632172427ea8"
+}

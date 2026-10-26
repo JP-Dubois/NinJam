@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "Art/VFX/Materials/Fireflies_Mat.mat",
+    "assetName": "Fireflies_Mat",
+    "assetId": "6997331d6f62c8ca092e95f2",
+    "datasetId": "c7fee299-ce5a-415e-a635-46eddd235e58",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "743a6de6-2c76-434a-ba2e-50af599f6176",
+    "sequenceNumber": 1,
+    "updated": "2026-02-19T15:58:29.5950000Z",
+    "timestamp": 1766421756,
+    "checksum": "f1d65f5137222c161acd3793d8fdd631",
+    "metaFileChecksum": "e4aec900f595ca4186b23b77579bed6d",
+    "metaFileTimestamp": 1766421756,
+    "unityGUID": "49f8ccc5f20f63c4d9341bc5ead4758b"
+}

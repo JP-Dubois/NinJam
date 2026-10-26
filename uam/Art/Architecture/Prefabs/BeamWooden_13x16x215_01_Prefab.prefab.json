@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "Art/Architecture/Prefabs/BeamWooden_13x16x215_01_Prefab.prefab",
+    "assetName": "BeamWooden_13x16x215_01_Prefab",
+    "assetId": "69837ef70b1bef094bfb5188",
+    "datasetId": "f7c41e0a-745c-4011-b582-d49f08f3ffa3",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "5eebd1b3-b5fb-43b4-b1b9-a32838c07097",
+    "sequenceNumber": 1,
+    "updated": "2026-02-04T17:16:49.5360000Z",
+    "timestamp": 1766421756,
+    "checksum": "56008f3bb125b32ccaa12fb2d75539bc",
+    "metaFileChecksum": "76ea8fb15ad185e52982a1e03fd807dd",
+    "metaFileTimestamp": 1766421756,
+    "unityGUID": "d628f823bc8f5e44aae234c564f15010"
+}

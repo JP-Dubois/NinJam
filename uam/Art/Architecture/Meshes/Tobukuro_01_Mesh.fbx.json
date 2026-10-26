@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "Art/Architecture/Meshes/Tobukuro_01_Mesh.fbx",
+    "assetName": "Tobukuro_01_Mesh",
+    "assetId": "69790806fc64d2b193e5706b",
+    "datasetId": "3c46a2ad-fa44-4043-babd-b1c72b430520",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "7013d7b5-36bf-4bf5-8063-e2a501777016",
+    "sequenceNumber": 1,
+    "updated": "2026-01-27T18:51:51.7880000Z",
+    "timestamp": 1766421756,
+    "checksum": "805be6000bc157dd080c8c6bff455ce9",
+    "metaFileChecksum": "e19d07c490b1da684637652ffcc1e19a",
+    "metaFileTimestamp": 1766421756,
+    "unityGUID": "0e6fda82f9473e94d99dbffc3f027e65"
+}

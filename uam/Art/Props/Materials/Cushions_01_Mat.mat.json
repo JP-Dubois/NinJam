@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "Cushions_01_Mat.mat",
+    "assetName": "Cushions_01_Mat",
+    "assetId": "6983aa20062620cbc326c926",
+    "datasetId": "a49f7293-7dec-46ce-9673-1cb354ef2f6c",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "26ec539d-3120-4285-9df9-6aa1e25902a3",
+    "sequenceNumber": 1,
+    "updated": "2026-02-04T20:22:43.7170000Z",
+    "timestamp": 1766421756,
+    "checksum": "d2b306c1a5dac51a6754280176973929",
+    "metaFileChecksum": "294e2791dc4588999e2765067611fd24",
+    "metaFileTimestamp": 1766421756,
+    "unityGUID": "db01bcc0b1b9ef94db3bb53eb7a0b99f"
+}

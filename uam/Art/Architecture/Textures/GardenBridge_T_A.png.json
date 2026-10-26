@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "Art/Architecture/Textures/GardenBridge_T_A.png",
+    "assetName": "GardenBridge_T_A",
+    "assetId": "696960612e5ab8ef61fe9776",
+    "datasetId": "ee2a3411-45cc-483a-b792-97b0bb0b3648",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "8f3198f3-2b78-42bd-bd5f-27cd5a472e46",
+    "sequenceNumber": 1,
+    "updated": "2026-01-15T21:47:27.1750000Z",
+    "timestamp": 1766421756,
+    "checksum": "a48d73708bcdbf9e9ad55628075161c0",
+    "metaFileChecksum": "845727a32ad2ab7d5b17208c1054a0f6",
+    "metaFileTimestamp": 1766421756,
+    "unityGUID": "0d95d1037dd0d504d9af079f6380dacc"
+}

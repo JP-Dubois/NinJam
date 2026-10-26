@@ -1,0 +1,11 @@
+{
+    "asset": "c9b63b36767f94835acd1ceb391d80e0",
+    "fileName": "019cd38f-906b-7988-98b4-a1e470185ec0_Preview.jpg",
+    "prompt": "Blue matte metal from a Space Marine armor",
+    "negativePrompt": "",
+    "model": "1a149e0e-3482-46a2-be9b-de997b8829fb",
+    "modelName": "Realistic Textures 3.0",
+    "customSeed": 1848130982,
+    "w3CTraceId": "ec4ebfc1a792f89eebcbab5312df595c",
+    "refinementMode": "Generation"
+}

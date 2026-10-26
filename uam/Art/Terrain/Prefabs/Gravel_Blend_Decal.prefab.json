@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "Art/Terrain/Prefabs/Gravel_Blend_Decal.prefab",
+    "assetName": "Gravel_Blend_Decal",
+    "assetId": "6995f613426fa79419569238",
+    "datasetId": "0057615a-0d16-4701-a465-05b290c1adb2",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "1389f0d2-9053-4ffa-b4d5-b5eb37ae88d7",
+    "sequenceNumber": 1,
+    "updated": "2026-02-18T17:27:26.2390000Z",
+    "timestamp": 1766421756,
+    "checksum": "fbe165b571e99b4e0264f0a2d95080f6",
+    "metaFileChecksum": "cfd6f227d5698553b121efccd18f7161",
+    "metaFileTimestamp": 1766421756,
+    "unityGUID": "61cdf40c62855704eb70a3331e87bf6b"
+}

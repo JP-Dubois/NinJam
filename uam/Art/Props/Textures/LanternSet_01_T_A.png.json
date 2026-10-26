@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "Art/Props/Textures/LanternSet_01_T_A.png",
+    "assetName": "LanternSet_01_T_A",
+    "assetId": "6983a9f60f0aa7d180c431e2",
+    "datasetId": "94ac8fd5-610a-44d4-bef9-93e0fe5ae63d",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "9c91b8ca-2ee2-46d9-a192-9983b3cfe227",
+    "sequenceNumber": 2,
+    "updated": "2026-02-24T20:01:43.3900000Z",
+    "timestamp": 1771964527,
+    "checksum": "340c1febec716900e1a1995764bd1250",
+    "metaFileChecksum": "ee67d4b2b6009dfd26335143b8daad93",
+    "metaFileTimestamp": 1771964527,
+    "unityGUID": "3b7c0de6b1243394990288cea2cc1e41"
+}

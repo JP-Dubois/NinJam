@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "Art/Architecture/Textures/BambooStructure_01_T_Mask.png",
+    "assetName": "BambooStructure_01_T_Mask",
+    "assetId": "69696061b72f586b40d8a345",
+    "datasetId": "e905b10e-6858-4f94-8b87-322fa9ba5635",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "6605981b-a330-477c-b015-cf5244740674",
+    "sequenceNumber": 1,
+    "updated": "2026-01-15T21:47:26.9520000Z",
+    "timestamp": 1766421756,
+    "checksum": "190807b658b70961ec2ccddf143f0c1a",
+    "metaFileChecksum": "985423a1e3585ae1886c4f2c8d7b51bf",
+    "metaFileTimestamp": 1766421756,
+    "unityGUID": "14c21ab1203f290469974009c34f66d9"
+}

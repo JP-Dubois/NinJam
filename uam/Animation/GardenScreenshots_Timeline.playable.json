@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "Animation/GardenScreenshots_Timeline.playable",
+    "assetName": "GardenScreenshots_Timeline",
+    "assetId": "69837ef90b1bef094bfb51a7",
+    "datasetId": "2e9ff1e7-af77-4fb6-a69c-424f5253dcde",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "bed1b94d-ff72-465c-92e2-4f8ddc454993",
+    "sequenceNumber": 1,
+    "updated": "2026-02-04T17:16:54.8600000Z",
+    "timestamp": 1766421756,
+    "checksum": "6ecbb0f6dc7cf85b9110fb43f7ee37dc",
+    "metaFileChecksum": "e1491e6d6d7b6171ba5f7ab604e708b1",
+    "metaFileTimestamp": 1766421756,
+    "unityGUID": "1048a78e3e801c94aaff914749e3c96e"
+}

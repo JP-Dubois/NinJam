@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "Shaders/TerrainBlendingDecal_Graph.shadergraph",
+    "assetName": "TerrainBlendingDecal_Graph",
+    "assetId": "69695fdfb72f586b40d8a30d",
+    "datasetId": "8f0e2367-3509-4115-b04c-3f6a9ac469cc",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "2c7a0f6a-f55c-4efc-88bf-a49731bd8be3",
+    "sequenceNumber": 4,
+    "updated": "2026-02-18T17:27:26.4330000Z",
+    "timestamp": 1766421756,
+    "checksum": "3353c1e5c1cafa6ee687f693e527e674",
+    "metaFileChecksum": "82193e4ac77494f11e3711d518190a77",
+    "metaFileTimestamp": 1766421756,
+    "unityGUID": "a6527c096d734314c9152a7663eb0837"
+}
