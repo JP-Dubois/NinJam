@@ -1,0 +1,21 @@
+{
+    "name": "JpPipelineTest.AssetPreviews.Editor",
+    "rootNamespace": "JpPipelineTest.AssetPreviews",
+    "references": [
+        "Unity.Pipeline",
+        "glTFast",
+        "glTFast.Export",
+        "IndusTrial.SceneSync.Editor"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": false,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

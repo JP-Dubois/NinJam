@@ -1,0 +1,19 @@
+{
+    "name": "JpPipelineTest.ScenePreview.Editor",
+    "rootNamespace": "JpPipelineTest.ScenePreview.Editor",
+    "references": [
+        "Unity.Pipeline",
+        "JpPipelineTest.ScenePreview"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": false,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
