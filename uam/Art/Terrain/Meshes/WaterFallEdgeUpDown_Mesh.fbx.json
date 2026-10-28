@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "Art/Terrain/Meshes/WaterFallEdgeUpDown_Mesh.fbx",
+    "assetName": "WaterFallEdgeUpDown_Mesh",
+    "assetId": "6994b9710b1bef094bfe1976",
+    "datasetId": "5f53c7e2-75f8-40fa-ae9c-b1cdfb0a1ade",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "bc7083de-eb34-47a3-a3f0-5553ca40eb4d",
+    "sequenceNumber": 1,
+    "updated": "2026-02-17T18:54:52.0820000Z",
+    "timestamp": 1766421756,
+    "checksum": "5e6b88bd335f8f4cb8c1af9c1625d4a7",
+    "metaFileChecksum": "bd34d6c97ca6c28eeb11f857520a5d0b",
+    "metaFileTimestamp": 1766421756,
+    "unityGUID": "3d1a6a60f1041d64eb2b5939d0bd38c6"
+}

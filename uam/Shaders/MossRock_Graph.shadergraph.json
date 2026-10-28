@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "Shaders/MossRock_Graph.shadergraph",
+    "assetName": "MossRock_Graph",
+    "assetId": "69695fe090634cad494bb210",
+    "datasetId": "ca199393-7eef-44bd-a251-c0a9975c9966",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "d1ede6b4-0714-4777-82a0-58424b00db45",
+    "sequenceNumber": 6,
+    "updated": "2026-02-18T17:27:26.7090000Z",
+    "timestamp": 1766421756,
+    "checksum": "08be3db79e47621f2b9c976b3e90d23e",
+    "metaFileChecksum": "73882b3d556dac2af6728ddca0e348f6",
+    "metaFileTimestamp": 1766421756,
+    "unityGUID": "3b215c3e58f4f47418634a57cc5c6c2e"
+}

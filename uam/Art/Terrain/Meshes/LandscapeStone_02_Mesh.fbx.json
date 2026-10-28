@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "Art/Terrain/Meshes/LandscapeStone_02_Mesh.fbx",
+    "assetName": "LandscapeStone_02_Mesh",
+    "assetId": "6994b9715225eb916c5a2e52",
+    "datasetId": "88599e2f-abb6-4c49-ab3d-2bce8877e287",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "bebe3f8e-e1dc-4b28-9916-e6280c44cf4a",
+    "sequenceNumber": 1,
+    "updated": "2026-02-17T18:54:51.6410000Z",
+    "timestamp": 1766421756,
+    "checksum": "f4d17f7314f699c64660a2138152d116",
+    "metaFileChecksum": "d2b480dd569eeb4aa87471986e3ca2f0",
+    "metaFileTimestamp": 1766421756,
+    "unityGUID": "b5824c3b7057b964ea15030cb03ac972"
+}

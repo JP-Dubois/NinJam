@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "Art/Vegetation/Prefabs/Lily_Pad_Cluster.prefab",
+    "assetName": "Lily_Pad_Cluster",
+    "assetId": "69960974e67e5f3d4cc42321",
+    "datasetId": "dbed7e38-a174-46aa-a537-0be57103e232",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "5f9fa2ae-ccb6-4859-8c12-4b17290c6957",
+    "sequenceNumber": 1,
+    "updated": "2026-02-18T18:48:28.9380000Z",
+    "timestamp": 1766421756,
+    "checksum": "4d80086c87167f0c2dc25ee96d0db6c0",
+    "metaFileChecksum": "83d352e6dad693e2668f557573c1369b",
+    "metaFileTimestamp": 1766421756,
+    "unityGUID": "4e7a5f8afc5822d439bae668cd535474"
+}

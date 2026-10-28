@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "Art/Architecture/Materials/RoofOrnament_01_Mat.mat",
+    "assetName": "RoofOrnament_01_Mat",
+    "assetId": "696960881e04ce3305960721",
+    "datasetId": "7a6001dd-e212-4847-88d2-a6cc84f98598",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "5423e1ff-9c50-4227-9de8-94ec0425b7c7",
+    "sequenceNumber": 1,
+    "updated": "2026-01-15T21:47:58.7170000Z",
+    "timestamp": 1766421756,
+    "checksum": "0bd5aa10b3120fd5bd0a4c0f13a245e8",
+    "metaFileChecksum": "91ce58ff02847a46977058cc4fc476f1",
+    "metaFileTimestamp": 1766421756,
+    "unityGUID": "ff644b58ea645c947be44a071b21eaf7"
+}

@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "Art/Terrain/Prefabs/Dirt_Blend_Decal.prefab",
+    "assetName": "Dirt_Blend_Decal",
+    "assetId": "6995f613ee52de298ca0111c",
+    "datasetId": "7eafbad2-d366-411e-aa25-e7f8db66c33e",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "fa82a278-e323-49b0-98a9-c3ae12311e95",
+    "sequenceNumber": 1,
+    "updated": "2026-02-18T17:27:26.6010000Z",
+    "timestamp": 1766421756,
+    "checksum": "678b070e9582917908cfd8506bf4647d",
+    "metaFileChecksum": "24644713912038d3e7370aef99eae99f",
+    "metaFileTimestamp": 1766421756,
+    "unityGUID": "878307b8eb2e5d247881619bac3e8716"
+}

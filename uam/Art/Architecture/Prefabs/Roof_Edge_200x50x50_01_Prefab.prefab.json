@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "Art/Architecture/Prefabs/Roof_Edge_200x50x50_01_Prefab.prefab",
+    "assetName": "Roof_Edge_200x50x50_01_Prefab",
+    "assetId": "69837ef80f0aa7d180c42f46",
+    "datasetId": "79b8a360-20d0-4b9e-b512-9cf068c1c988",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "bccc0846-fb54-4433-a76d-f0c8e0a8d357",
+    "sequenceNumber": 1,
+    "updated": "2026-02-04T17:16:55.5200000Z",
+    "timestamp": 1766421756,
+    "checksum": "a661245909e54df54d590402d6af5cd4",
+    "metaFileChecksum": "b485da34a61e50634708f117a4e23002",
+    "metaFileTimestamp": 1766421756,
+    "unityGUID": "892e702d4a31cb743af1bc95da17a848"
+}

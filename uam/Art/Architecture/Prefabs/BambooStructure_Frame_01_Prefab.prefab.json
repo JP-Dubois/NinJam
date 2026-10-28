@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "Art/Architecture/Prefabs/BambooStructure_Frame_01_Prefab.prefab",
+    "assetName": "BambooStructure_Frame_01_Prefab",
+    "assetId": "69837ef792409ac6d5078ecc",
+    "datasetId": "09f9403e-69d8-499b-b6cc-73555ea4d566",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "05d46094-47fe-4273-a1d2-39537e88777f",
+    "sequenceNumber": 1,
+    "updated": "2026-02-04T17:16:49.6540000Z",
+    "timestamp": 1766421756,
+    "checksum": "7f9cc47f5a70af94a1f769b8e77b0ba2",
+    "metaFileChecksum": "fe91806b5d679a7ee511cee46d801d52",
+    "metaFileTimestamp": 1766421756,
+    "unityGUID": "cc991827cf50b8f4094438cad24079cc"
+}

@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "Shaders/Gravels_ShaderGraph.shadergraph",
+    "assetName": "Gravels_ShaderGraph",
+    "assetId": "69695fdf2e5ab8ef61fe9747",
+    "datasetId": "8dbea189-e0e7-4e9c-914a-b63d2baad18a",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "c46eb7f6-71c8-40b9-87d4-533296ff8116",
+    "sequenceNumber": 4,
+    "updated": "2026-02-17T15:19:05.6920000Z",
+    "timestamp": 1766421756,
+    "checksum": "bb6d9db67339f72d5485abf6620fb74b",
+    "metaFileChecksum": "d2498152b5e1f6adc6eb038f632a83b9",
+    "metaFileTimestamp": 1766421756,
+    "unityGUID": "f9d821d0342b4294fbb1c5a4cd670a9b"
+}

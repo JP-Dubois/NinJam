@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "Art/Terrain/Prefabs/WaterFallParticles_Prefab.prefab",
+    "assetName": "WaterFallParticles_Prefab",
+    "assetId": "6995f6135460d991897a1af1",
+    "datasetId": "bb151130-e829-409a-8ad0-1be73283914b",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "7b0a65a2-d5f3-403f-bd25-164c899babe9",
+    "sequenceNumber": 1,
+    "updated": "2026-02-18T17:27:29.1790000Z",
+    "timestamp": 1766421756,
+    "checksum": "c91e073726469444a6feb143c5eebe99",
+    "metaFileChecksum": "3a16c9889a39adb759105313f629736f",
+    "metaFileTimestamp": 1766421756,
+    "unityGUID": "5fbba485073901444ad705266fd00a92"
+}

@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "TablewareSet_Bowl_04_Mesh.fbx",
+    "assetName": "TablewareSet_Bowl_04_Mesh",
+    "assetId": "6989feb5771daef4cf40828f",
+    "datasetId": "5a63df85-e8b3-4e2f-a591-d80cd86b02ed",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "b1ade644-62d3-4771-a1b8-124781d9d204",
+    "sequenceNumber": 1,
+    "updated": "2026-02-09T15:35:30.7670000Z",
+    "timestamp": 1766421756,
+    "checksum": "4e8107887e57789a6f2f738b39c5f3c5",
+    "metaFileChecksum": "58a9879cacaa17fc49ec946dfeafac0d",
+    "metaFileTimestamp": 1766421756,
+    "unityGUID": "392b5d15c0c65b446b6147950867be1a"
+}

@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "Art/Architecture/Meshes/Gate_400_01_Mesh.fbx",
+    "assetName": "Gate_400_01_Mesh",
+    "assetId": "69790804e814e973e2aa415c",
+    "datasetId": "58731968-ae96-47a8-94a1-8d7a5501c9a7",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "91df8ea5-3311-4f10-b8b2-cf5af316fdfa",
+    "sequenceNumber": 1,
+    "updated": "2026-01-27T18:48:22.5840000Z",
+    "timestamp": 1766421756,
+    "checksum": "4d719f0e83631629650650e4c11171cf",
+    "metaFileChecksum": "6d5519bed0e58fc1127fce1637d8fcb3",
+    "metaFileTimestamp": 1766421756,
+    "unityGUID": "814efcc895c5e8c4099380732f3eeac2"
+}

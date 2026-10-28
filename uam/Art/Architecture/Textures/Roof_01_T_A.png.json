@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "Art/Architecture/Textures/Roof_01_T_A.png",
+    "assetName": "Roof_01_T_A",
+    "assetId": "696960612e5ab8ef61fe978a",
+    "datasetId": "5507461e-5082-487b-a556-b88eea5316e4",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "8f90dbce-6d8d-463d-931a-2eecd3d41b88",
+    "sequenceNumber": 1,
+    "updated": "2026-01-15T21:47:26.8730000Z",
+    "timestamp": 1766421756,
+    "checksum": "b78756290d81530645d8f4b9ec08e870",
+    "metaFileChecksum": "3e541c7e503082a09fb8c653bd9a27fa",
+    "metaFileTimestamp": 1766421756,
+    "unityGUID": "fe04aee87000adf4ea5911db0bbabacf"
+}

@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "Art/Architecture/Prefabs/Tatami_200x100_02_Prefab.prefab",
+    "assetName": "Tatami_200x100_02_Prefab",
+    "assetId": "69837ef98504196f74fac9a4",
+    "datasetId": "bb8d24d3-1196-43ed-a622-f61b5bf9723a",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "eb36c3f9-6fba-49a4-a561-eebdd61bdc9d",
+    "sequenceNumber": 1,
+    "updated": "2026-02-04T17:16:58.5550000Z",
+    "timestamp": 1766421756,
+    "checksum": "4bd8ca72ddd42f786c3839ed144370d5",
+    "metaFileChecksum": "29428a6fdd7479f6d1c2f8e3a9e1e9ca",
+    "metaFileTimestamp": 1766421756,
+    "unityGUID": "ffa81299283cb784bae19fbd14c5329f"
+}

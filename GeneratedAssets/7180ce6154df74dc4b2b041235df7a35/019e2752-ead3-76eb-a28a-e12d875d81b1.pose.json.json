@@ -1,0 +1,12 @@
+{
+    "asset": "7180ce6154df74dc4b2b041235df7a35",
+    "fileName": "019e2752-ead3-76eb-a28a-e12d875d81b1.pose.json",
+    "prompt": "Fast athletic sprint, dynamic rogue run, leaning forward, high energy, fluid movement, high-fidelity humanoid animation.",
+    "negativePrompt": "",
+    "model": "unity-text-to-motion",
+    "modelName": "Text to Motion",
+    "customSeed": 1709353219,
+    "w3CTraceId": "",
+    "feedback": 0,
+    "isTrimmed": false
+}

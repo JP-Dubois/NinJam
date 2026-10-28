@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "Art/Architecture/Meshes/Wall_300x200_01_Mesh.fbx",
+    "assetName": "Wall_300x200_01_Mesh",
+    "assetId": "69790805af3002a580573349",
+    "datasetId": "29ba29f9-a2fb-41fc-93ac-b8512e771751",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "fdefdcf1-9606-4e87-bd73-c83d9c383806",
+    "sequenceNumber": 1,
+    "updated": "2026-01-27T18:51:49.5180000Z",
+    "timestamp": 1766421756,
+    "checksum": "7d4b5873e8a3c1add6eb03e062dc048b",
+    "metaFileChecksum": "ef1bde5e9ff6958533d6274dfbcbfa02",
+    "metaFileTimestamp": 1766421756,
+    "unityGUID": "21419cd66a162424abbab27fb3f28fb4"
+}

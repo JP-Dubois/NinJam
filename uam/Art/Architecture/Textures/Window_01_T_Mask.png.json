@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "Art/Architecture/Textures/Window_01_T_Mask.png",
+    "assetName": "Window_01_T_Mask",
+    "assetId": "696960621e04ce33059606da",
+    "datasetId": "506c035a-3de3-43f9-b255-33c0cb15f5c3",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "622e15a4-6727-4195-8eeb-7ab14b0110c7",
+    "sequenceNumber": 1,
+    "updated": "2026-01-15T21:47:33.1080000Z",
+    "timestamp": 1766421756,
+    "checksum": "7c639383bef3f357b50a76ac4e1a8fba",
+    "metaFileChecksum": "8efe9ba32b03852976a4411e72cf5de3",
+    "metaFileTimestamp": 1766421756,
+    "unityGUID": "5dd448d516d11e84ea9ae3771d31db8b"
+}

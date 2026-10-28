@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "PotHook_01_MAT.mat",
+    "assetName": "PotHook_01_MAT",
+    "assetId": "6983aa203915a9d1f38f1dc8",
+    "datasetId": "39921ffc-0773-4584-8fb8-e2e3d2d2efaf",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "48683eca-5a79-4fb2-95f0-37346dab2448",
+    "sequenceNumber": 1,
+    "updated": "2026-02-04T20:22:44.6210000Z",
+    "timestamp": 1766421756,
+    "checksum": "87a51e119d79120e9d44f05bb109bbcf",
+    "metaFileChecksum": "4b7740c6dcfd8873ef9af577ab95c00b",
+    "metaFileTimestamp": 1766421756,
+    "unityGUID": "3034bbc215b72494d89f65111f73b825"
+}

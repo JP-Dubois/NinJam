@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "Art/Terrain/Textures/Grass_01_T_H.png",
+    "assetName": "Grass_01_T_H",
+    "assetId": "698cccff4e02f55ed9635b3a",
+    "datasetId": "c13dd063-21fa-4a2f-9ef5-cee027665e2a",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "1af6631e-8ebe-4bef-89ab-e719579a4c5c",
+    "sequenceNumber": 1,
+    "updated": "2026-02-11T18:40:05.5770000Z",
+    "timestamp": 1766421756,
+    "checksum": "5eeeaa8b43ee56795cfdfeb557ad4e1b",
+    "metaFileChecksum": "8d5a2e2668164919a5ecf626ee83bac8",
+    "metaFileTimestamp": 1766421756,
+    "unityGUID": "e9b44df76e8546f4d807ca8feb8089de"
+}

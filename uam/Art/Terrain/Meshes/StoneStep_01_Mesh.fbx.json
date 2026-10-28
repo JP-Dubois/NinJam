@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "Art/Terrain/Meshes/StoneStep_01_Mesh.fbx",
+    "assetName": "StoneStep_01_Mesh",
+    "assetId": "6994b971c97570ecaf1e36cd",
+    "datasetId": "8449caf4-d035-44b7-841d-4a5a15d990de",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "50899d8a-5e01-4e89-b18c-3d3e0f485fde",
+    "sequenceNumber": 1,
+    "updated": "2026-02-17T18:54:52.1300000Z",
+    "timestamp": 1766421756,
+    "checksum": "df4608628636a93d9d46b3577cec2e21",
+    "metaFileChecksum": "2ce53fbd1b55de1cd8fa451df67d8f33",
+    "metaFileTimestamp": 1766421756,
+    "unityGUID": "61eda8d6a08330d40bd5023d62efd42d"
+}

@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "Art/Props/Materials/DecorationSet_01_Mat.mat",
+    "assetName": "DecorationSet_01_Mat",
+    "assetId": "6983aa20402b57623cb8899e",
+    "datasetId": "682958da-c7d6-42ce-b850-5fd1621bea6e",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "8b9729f9-c10c-4551-b597-dbfea6b8f0c7",
+    "sequenceNumber": 2,
+    "updated": "2026-02-24T19:54:04.4630000Z",
+    "timestamp": 1771962753,
+    "checksum": "1092c52330e7810bdb02fcfd503bd62c",
+    "metaFileChecksum": "84daef5af463c07ea654d454e4519f8e",
+    "metaFileTimestamp": 1766421756,
+    "unityGUID": "bb528b503503a684ebaddb3d14db0586"
+}

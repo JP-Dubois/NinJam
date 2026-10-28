@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "Art/Architecture/Materials/Door_01_Mat.mat",
+    "assetName": "Door_01_Mat",
+    "assetId": "696960891e04ce330596072d",
+    "datasetId": "aeb338ca-c311-4ae4-a459-574fc5cdaf56",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "6a34aac2-e09c-46b0-b1ec-82127f914783",
+    "sequenceNumber": 1,
+    "updated": "2026-01-15T21:47:59.0380000Z",
+    "timestamp": 1766421756,
+    "checksum": "a1a45db0ada11c576bcccddae05d0e5a",
+    "metaFileChecksum": "8de7172affaa677741b6ddae8c5ef63b",
+    "metaFileTimestamp": 1766421756,
+    "unityGUID": "25fdb195d17c226408fc981b30984b94"
+}

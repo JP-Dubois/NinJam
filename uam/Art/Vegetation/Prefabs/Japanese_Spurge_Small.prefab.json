@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "Art/Vegetation/Prefabs/Japanese_Spurge_Small.prefab",
+    "assetName": "Japanese_Spurge_Small",
+    "assetId": "69960974e67e5f3d4cc4231e",
+    "datasetId": "4987a4f9-cd3b-4840-a44f-466916f033ee",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "8303facc-2a06-4cbe-a651-135b6e94647d",
+    "sequenceNumber": 1,
+    "updated": "2026-02-18T18:48:29.0660000Z",
+    "timestamp": 1766421756,
+    "checksum": "406e2b6c46073bff070e4e05b3158eee",
+    "metaFileChecksum": "42d083aa356806c7bcb5fac994381e5b",
+    "metaFileTimestamp": 1766421756,
+    "unityGUID": "6a0777995f324d146a1779092bfc0983"
+}

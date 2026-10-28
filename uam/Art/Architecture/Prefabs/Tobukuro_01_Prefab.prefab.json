@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "Art/Architecture/Prefabs/Tobukuro_01_Prefab.prefab",
+    "assetName": "Tobukuro_01_Prefab",
+    "assetId": "69837ef992409ac6d5078f1d",
+    "datasetId": "9b012cf4-a6aa-4521-9354-9018f1cb2748",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "025c1e31-b30c-4142-b8cb-b4033e30599e",
+    "sequenceNumber": 1,
+    "updated": "2026-02-04T17:16:58.4880000Z",
+    "timestamp": 1766421756,
+    "checksum": "cf476d8d99402e66b7940e244f46a63d",
+    "metaFileChecksum": "c426a4b6692279721330cc5532059346",
+    "metaFileTimestamp": 1766421756,
+    "unityGUID": "6b4d167e6fa97ff4585a809df5be9908"
+}

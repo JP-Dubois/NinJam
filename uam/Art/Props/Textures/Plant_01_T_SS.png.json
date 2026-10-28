@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "Plant_01_T_SS.png",
+    "assetName": "Plant_01_T_SS",
+    "assetId": "6983a9f6de7565c1c795fe94",
+    "datasetId": "cc24b16a-98d4-47ab-b3b5-439fb2e0ed4c",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "1faa6332-884f-4259-aad7-1a341379666f",
+    "sequenceNumber": 1,
+    "updated": "2026-02-04T20:20:20.4720000Z",
+    "timestamp": 1766421756,
+    "checksum": "51528f6b0c07e5d949dbefa06275cf13",
+    "metaFileChecksum": "1eeba3c9be36f63d61f57c26730fc2f1",
+    "metaFileTimestamp": 1766421756,
+    "unityGUID": "a259ef72e9357b043a8640c2334675e0"
+}

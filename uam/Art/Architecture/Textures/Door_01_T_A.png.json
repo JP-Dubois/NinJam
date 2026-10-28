@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "Art/Architecture/Textures/Door_01_T_A.png",
+    "assetName": "Door_01_T_A",
+    "assetId": "696960612e5ab8ef61fe9774",
+    "datasetId": "75f1539c-6b4c-4287-8597-240580461a51",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "6597be0b-eced-41cf-8f95-31cf25ad4697",
+    "sequenceNumber": 1,
+    "updated": "2026-01-15T21:47:27.6110000Z",
+    "timestamp": 1766421756,
+    "checksum": "c017819637ef1d066f6484bb4cbecc65",
+    "metaFileChecksum": "cad42c744dcf24ee87218cba715d033a",
+    "metaFileTimestamp": 1766421756,
+    "unityGUID": "79a19c16c1fb33b499cd26ba2552dedc"
+}

@@ -1,0 +1,11 @@
+{
+    "m_Dictionary": {
+        "m_DictionaryValues": [
+            {
+                "type": "Unity.AssetManager.Core.Editor.SavedAssetSearchFilterSettings, Unity.AssetManager.Core.Editor, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+                "key": "AM4U.savedAssetSearchFilterSettings",
+                "value": "{\"m_Value\":{\"m_SavedAssetSearchFilters\":[{\"m_FilterId\":\"3e3e7f9a-3185-4f25-a61c-e9d9682df1cd\",\"m_OrganizationId\":\"2475029114010\",\"m_FilterName\":\"Only Prefabs\",\"m_AssetSearchFilter\":{\"Searches\":[\"Bamboo\"],\"AssetIds\":[],\"AssetVersions\":[],\"CreatedBy\":[],\"UpdatedBy\":[],\"Status\":[],\"Collection\":[\"\"],\"AssetTypeStrings\":[\"Prefab\"],\"AssetTypes\":[],\"Tags\":[],\"Labels\":[],\"IsExactMatchSearch\":false,\"m_SerializableSearchFilterMetadata\":{\"textMedatatas\":[],\"booleanMedatatas\":[],\"numberMedatatas\":[],\"urlMedatatas\":[],\"timestampMedatatas\":[],\"userMedatatas\":[],\"singleSelectionMedatatas\":[],\"multiSelectionMedatatas\":[]}},\"m_SortingOptions\":{\"SortField\":0,\"SortingOrder\":1}}]}}"
+            }
+        ]
+    }
+}

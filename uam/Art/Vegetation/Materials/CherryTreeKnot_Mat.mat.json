@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "Art/Vegetation/Materials/CherryTreeKnot_Mat.mat",
+    "assetName": "CherryTreeKnot_Mat",
+    "assetId": "699608fa5460d991897a1c48",
+    "datasetId": "27e0c3bb-4913-486c-92cc-4c68732ecb2c",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "c69297b9-af23-40ea-af57-014a3b96c12d",
+    "sequenceNumber": 2,
+    "updated": "2026-02-18T18:48:27.3130000Z",
+    "timestamp": 1766421756,
+    "checksum": "72d139e5e7ddc8dcf2a36e376bbab377",
+    "metaFileChecksum": "280fee765072572611cb1a09349aa40a",
+    "metaFileTimestamp": 1766421756,
+    "unityGUID": "f725de1af5c3da645b76dd08fc2bd951"
+}

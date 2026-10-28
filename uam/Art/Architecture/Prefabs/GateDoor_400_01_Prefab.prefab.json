@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "Art/Architecture/Prefabs/GateDoor_400_01_Prefab.prefab",
+    "assetName": "GateDoor_400_01_Prefab",
+    "assetId": "69837ef8de7565c1c795fbda",
+    "datasetId": "3db04436-465a-4303-a06f-a7b53717f90d",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "78048407-31cd-4af0-8592-07a1b9e22d26",
+    "sequenceNumber": 1,
+    "updated": "2026-02-04T17:16:54.7860000Z",
+    "timestamp": 1766421756,
+    "checksum": "2df0bff03269981cf85ce86ad4c196dd",
+    "metaFileChecksum": "acbf796f0392c6ca08c1b6abfeb95241",
+    "metaFileTimestamp": 1766421756,
+    "unityGUID": "a02248f3bcd07ec498c4887cad97c5de"
+}

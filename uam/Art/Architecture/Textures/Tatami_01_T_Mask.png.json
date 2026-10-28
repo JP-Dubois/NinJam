@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "Art/Architecture/Textures/Tatami_01_T_Mask.png",
+    "assetName": "Tatami_01_T_Mask",
+    "assetId": "696960611e04ce33059606b4",
+    "datasetId": "e8a3964a-5a45-4cdb-8d72-36fd0410dac6",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "3ebcb9fa-dc6a-43a2-b775-4d5fd2402a5d",
+    "sequenceNumber": 1,
+    "updated": "2026-01-15T21:47:27.5000000Z",
+    "timestamp": 1766421756,
+    "checksum": "522c82d371386e16d79594e37d32e755",
+    "metaFileChecksum": "830cde90a88983e54a8c4d8ed16a076e",
+    "metaFileTimestamp": 1766421756,
+    "unityGUID": "f424fe2441e9bbb408f606da9d5ea74c"
+}

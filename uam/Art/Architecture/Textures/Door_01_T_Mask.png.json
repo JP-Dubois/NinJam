@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "Art/Architecture/Textures/Door_01_T_Mask.png",
+    "assetName": "Door_01_T_Mask",
+    "assetId": "696960613a43c3d7d39b4658",
+    "datasetId": "e2915b0f-8473-421c-ae46-328f0f8e65bd",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "abc6b040-28a9-4135-a77c-40da2f3109ab",
+    "sequenceNumber": 1,
+    "updated": "2026-01-15T21:47:28.9440000Z",
+    "timestamp": 1766421756,
+    "checksum": "e2271c3d9639e8cd10f93c6dab8fb766",
+    "metaFileChecksum": "12e361e999429ad3e42f8d39a3c55a60",
+    "metaFileTimestamp": 1766421756,
+    "unityGUID": "41ad4afc11a5c784f89cd24520066892"
+}

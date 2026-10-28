@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "TablewareSet_Plate_01_Prefab.prefab",
+    "assetName": "TablewareSet_Plate_01_Prefab",
+    "assetId": "6989ff470b1bef094bfc6259",
+    "datasetId": "13caf872-cf66-42ab-88f0-3b6cc1afc610",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "4151cf81-ea0c-4097-87e8-160c24bf4921",
+    "sequenceNumber": 1,
+    "updated": "2026-02-09T15:37:52.4100000Z",
+    "timestamp": 1766421756,
+    "checksum": "1fe5f97a59691c25d713ca430b758e4d",
+    "metaFileChecksum": "2291e499962c056e41793655f5377b2c",
+    "metaFileTimestamp": 1766421756,
+    "unityGUID": "29e33d97a01992f41bdbfb51226ee1c0"
+}

@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "Firepot_01_Prefab.prefab",
+    "assetName": "Firepot_01_Prefab",
+    "assetId": "6989ff48771daef4cf4082f5",
+    "datasetId": "fb09e0e9-83ec-4f7a-80c1-61c241ee6604",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "d7b3d36a-86e9-4c90-a683-fe9d79324285",
+    "sequenceNumber": 1,
+    "updated": "2026-02-09T15:37:52.3960000Z",
+    "timestamp": 1766421756,
+    "checksum": "2ba5ca755835830152d7df5a50cc86c9",
+    "metaFileChecksum": "8ffc9ff6d36a766c86a20ac45db775cf",
+    "metaFileTimestamp": 1766421756,
+    "unityGUID": "8cb04f5f2608dea4a8d9d09cfa83cf5b"
+}

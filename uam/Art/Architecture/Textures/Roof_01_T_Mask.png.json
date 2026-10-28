@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "Art/Architecture/Textures/Roof_01_T_Mask.png",
+    "assetName": "Roof_01_T_Mask",
+    "assetId": "696960610b666ac742022d48",
+    "datasetId": "a659f305-4d6b-4bfe-adde-a6787d67c1ba",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "cf97ce3f-5f9b-4c9b-955d-7ff2a96bfbdc",
+    "sequenceNumber": 1,
+    "updated": "2026-01-15T21:47:24.0500000Z",
+    "timestamp": 1766421756,
+    "checksum": "6db2b9972b156e1621075750143534ea",
+    "metaFileChecksum": "225b51971e79cf2672264c20dfca2279",
+    "metaFileTimestamp": 1766421756,
+    "unityGUID": "08b86e223483ed846b028d3a4c929d3c"
+}

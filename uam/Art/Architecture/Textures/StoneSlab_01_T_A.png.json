@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "Art/Architecture/Textures/StoneSlab_01_T_A.png",
+    "assetName": "StoneSlab_01_T_A",
+    "assetId": "69696061e53bc47651c43522",
+    "datasetId": "df5fe752-89f0-4669-bf2f-0831974293d6",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "a00c696d-94ef-4ef5-9761-45f9700b634b",
+    "sequenceNumber": 1,
+    "updated": "2026-01-15T21:47:25.6320000Z",
+    "timestamp": 1766421756,
+    "checksum": "46fd27bc1460e7f227d55860100bc753",
+    "metaFileChecksum": "08a06c43896919551163f0f214eed643",
+    "metaFileTimestamp": 1766421756,
+    "unityGUID": "1e2ebdddcad2e0c4c8d50561048ac73e"
+}

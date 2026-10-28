@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "Cone_Mesh.fbx",
+    "assetName": "Cone_Mesh",
+    "assetId": "6989ff4796177c8c95cbc710",
+    "datasetId": "9c902081-a5d0-42ad-a80c-f264ffe600b5",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "1e0d410d-31e7-4fa2-91f5-962989e5cfc3",
+    "sequenceNumber": 1,
+    "updated": "2026-02-09T15:37:52.4770000Z",
+    "timestamp": 1766421756,
+    "checksum": "d19c1a157696e959fff0cf04767e3597",
+    "metaFileChecksum": "777c25694caa24c0dd2e7cab678db8cd",
+    "metaFileTimestamp": 1766421756,
+    "unityGUID": "e8852ec5e0ab47049b992cf13d0322cc"
+}

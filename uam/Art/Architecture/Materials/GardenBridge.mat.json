@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "Art/Architecture/Materials/GardenBridge.mat",
+    "assetName": "GardenBridge",
+    "assetId": "6969608890634cad494bb26d",
+    "datasetId": "bf5935cd-f35a-4ab7-b49b-51b1e92a0541",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "69bc0826-5544-4012-a48e-915a6382ea6a",
+    "sequenceNumber": 1,
+    "updated": "2026-01-15T21:47:59.3410000Z",
+    "timestamp": 1766421756,
+    "checksum": "bc414f5bde9d06df51c4a7b823031c5c",
+    "metaFileChecksum": "b231af933c6c9d24b55c81c304b7a12b",
+    "metaFileTimestamp": 1766421756,
+    "unityGUID": "93cccc3be5a5cdb438d13374c82b2af5"
+}

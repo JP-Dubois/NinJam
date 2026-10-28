@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "Art/Terrain/Textures/Gravel_01_T_H.png",
+    "assetName": "Gravel_01_T_H",
+    "assetId": "69695fe0070c93cb454d7d6a",
+    "datasetId": "d734bde9-f0a9-4e73-b2fc-6e06b778b25a",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "173fef51-c922-49b0-8a2a-ef16f6cf804f",
+    "sequenceNumber": 5,
+    "updated": "2026-02-11T18:40:05.6530000Z",
+    "timestamp": 1770835114,
+    "checksum": "6ab4df6c792ff8e57f0503553d82ff92",
+    "metaFileChecksum": "001aff23ba6f1fd8803bd27f34d4efca",
+    "metaFileTimestamp": 1770835114,
+    "unityGUID": "501ca71af9bc3614bb46064fe220fd14"
+}

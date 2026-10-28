@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "Art/Terrain/Textures/Gravel_01_T_MAOS.png",
+    "assetName": "Gravel_01_T_MAOS",
+    "assetId": "698cccff155d46ee2904492c",
+    "datasetId": "c5c2c765-4871-47e9-9699-8cff690965ff",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "9e8ceca5-d26e-4912-9274-ee4fa147f153",
+    "sequenceNumber": 1,
+    "updated": "2026-02-11T18:40:07.4050000Z",
+    "timestamp": 1766421756,
+    "checksum": "a9ce08e7481d434ab9b52237bcf9de15",
+    "metaFileChecksum": "f7efb4b4c7ec5deef218090e37bf7c98",
+    "metaFileTimestamp": 1766421756,
+    "unityGUID": "8390bb6d955aa9541879c5a62b0cbec8"
+}

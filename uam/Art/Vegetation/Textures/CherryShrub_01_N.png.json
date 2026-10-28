@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "Art/Vegetation/Textures/CherryShrub_01_N.png",
+    "assetName": "CherryShrub_01_N",
+    "assetId": "6995feb6e67e5f3d4cc421e5",
+    "datasetId": "17307a4c-ce6d-4b11-924b-a07c05aa015d",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "9508af69-fc64-401a-912b-bc2f9d6a244d",
+    "sequenceNumber": 1,
+    "updated": "2026-02-18T18:02:43.4170000Z",
+    "timestamp": 1766421756,
+    "checksum": "c7ace7c93ac78a6643fa7525d4dd0de6",
+    "metaFileChecksum": "2f717ff0e80e847231a1d3f4525faf15",
+    "metaFileTimestamp": 1766421756,
+    "unityGUID": "921b6e8a2042dd24e87c97c36857dae5"
+}

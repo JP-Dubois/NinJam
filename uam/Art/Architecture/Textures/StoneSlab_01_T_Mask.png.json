@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "Art/Architecture/Textures/StoneSlab_01_T_Mask.png",
+    "assetName": "StoneSlab_01_T_Mask",
+    "assetId": "696960616657f87cfa3c352a",
+    "datasetId": "cd70d337-e90d-4e5d-b010-10205e0c38b2",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "aec59870-ce9a-4ca9-b604-e619de7ccc0f",
+    "sequenceNumber": 1,
+    "updated": "2026-01-15T21:47:21.7070000Z",
+    "timestamp": 1766421756,
+    "checksum": "38b8f8e4b4fb05b8f3c0aa37ab0fdd44",
+    "metaFileChecksum": "e2eba3fce8fa06584428fdf528a3a278",
+    "metaFileTimestamp": 1766421756,
+    "unityGUID": "1aed732eb01f5374b8f1921870be9a85"
+}

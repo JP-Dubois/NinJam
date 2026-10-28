@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "Art/VFX/Prefabs/Fireflies_Prefab.prefab",
+    "assetName": "Fireflies_Prefab",
+    "assetId": "699e202e14751fe26beb64a1",
+    "datasetId": "bb24cc14-1037-478f-83c3-64f6d20d699d",
+    "projectId": "6f6b645a-0f96-4bcd-9379-b41f64ba0241",
+    "organizationId": "2475029114010",
+    "versionId": "449bec32-82c3-4ec5-821b-a777c2f47111",
+    "sequenceNumber": 1,
+    "updated": "2026-02-24T22:03:34.9510000Z",
+    "timestamp": 1766421756,
+    "checksum": "d00136f0b9acda7d387a11c9cabd6f58",
+    "metaFileChecksum": "94a807ab20458f01dac56c926985d240",
+    "metaFileTimestamp": 1766421756,
+    "unityGUID": "95d1715d389622440982df9116268cc4"
+}

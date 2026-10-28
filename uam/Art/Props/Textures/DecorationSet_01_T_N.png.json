@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "Art/Props/Textures/DecorationSet_01_T_N.png",
+    "assetName": "DecorationSet_01_T_N",
+    "assetId": "6983a9f7de7565c1c795fea4",
+    "datasetId": "fc4f6646-0191-4168-a374-90090e2de60e",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "ea328688-5705-4856-b85c-c930b0d49d05",
+    "sequenceNumber": 2,
+    "updated": "2026-02-24T19:54:03.2720000Z",
+    "timestamp": 1766421756,
+    "checksum": "d1c52017903a72514d7949c932148343",
+    "metaFileChecksum": "6b1caf407120d71c7179f718b7455275",
+    "metaFileTimestamp": 1766421756,
+    "unityGUID": "3cb58cb124aa2c842a1252c8bdd3c5a7"
+}

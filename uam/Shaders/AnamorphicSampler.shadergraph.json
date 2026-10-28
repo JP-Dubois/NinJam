@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "Shaders/AnamorphicSampler.shadergraph",
+    "assetName": "AnamorphicSampler",
+    "assetId": "69695fdf2e5ab8ef61fe9749",
+    "datasetId": "f693eb4d-e415-4be9-8f5e-36a767a33db4",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "ea251de7-d047-46c6-a224-3092a9fd56a9",
+    "sequenceNumber": 1,
+    "updated": "2026-01-15T21:45:09.6980000Z",
+    "timestamp": 1766421756,
+    "checksum": "7eac656ca00ac688e05b82cc31f8241d",
+    "metaFileChecksum": "7d6e98113e331a9ff798f3f69461d1f8",
+    "metaFileTimestamp": 1766421756,
+    "unityGUID": "d53ce6608d465bf48bd263fcf05d9df7"
+}

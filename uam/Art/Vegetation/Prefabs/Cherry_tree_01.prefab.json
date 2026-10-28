@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "Art/Vegetation/Prefabs/Cherry_tree_01.prefab",
+    "assetName": "Cherry_tree_01",
+    "assetId": "699609745460d991897a1c98",
+    "datasetId": "dda3c481-a600-4da2-a60f-0069859998fa",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "a022da89-b67d-45ee-bd8c-13eecf8a8306",
+    "sequenceNumber": 1,
+    "updated": "2026-02-18T18:48:30.6730000Z",
+    "timestamp": 1766421756,
+    "checksum": "88dbb0a1609b9af99e5d1e8789ab0b32",
+    "metaFileChecksum": "817350cf046118ce65f46327f0fd997c",
+    "metaFileTimestamp": 1766421756,
+    "unityGUID": "b8f8af76345602948a0450c5357cd6f4"
+}

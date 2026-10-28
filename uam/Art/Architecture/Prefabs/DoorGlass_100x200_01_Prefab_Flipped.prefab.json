@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "Art/Architecture/Prefabs/DoorGlass_100x200_01_Prefab_Flipped.prefab",
+    "assetName": "DoorGlass_100x200_01_Prefab_Flipped",
+    "assetId": "69837ef8de7565c1c795fbcb",
+    "datasetId": "8f2b2bba-7fac-4b7d-8e48-4cca97954453",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "381f8c95-cf4e-47c4-ab7c-695f2ed09494",
+    "sequenceNumber": 1,
+    "updated": "2026-02-04T17:16:53.4860000Z",
+    "timestamp": 1766421756,
+    "checksum": "03bdfe2db6e7d5a71397ac033d94e39a",
+    "metaFileChecksum": "f6f7399c29b191c6c6415909af827624",
+    "metaFileTimestamp": 1766421756,
+    "unityGUID": "27e140a629ea9d94e8c14bd198718b56"
+}

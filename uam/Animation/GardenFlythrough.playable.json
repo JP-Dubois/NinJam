@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "Animation/GardenFlythrough.playable",
+    "assetName": "GardenFlythrough",
+    "assetId": "69837ef992409ac6d5078f13",
+    "datasetId": "8f8ba02f-9a74-41a7-82b2-a8f88c7e2e24",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "33abac06-c2a1-4f73-9d9b-d1e6ababeaf8",
+    "sequenceNumber": 1,
+    "updated": "2026-02-04T17:16:54.6680000Z",
+    "timestamp": 1766421756,
+    "checksum": "5e326eb13ae1ad4ab1af6dfc8ce45d38",
+    "metaFileChecksum": "df42adfa910a1701f9b8e6dc3a64e6af",
+    "metaFileTimestamp": 1766421756,
+    "unityGUID": "d4243a58cd519a2449a68b6385621f94"
+}

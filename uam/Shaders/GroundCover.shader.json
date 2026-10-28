@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "Shaders/GroundCover.shader",
+    "assetName": "GroundCover.shader",
+    "assetId": "6937460de17e252e640d01d7",
+    "datasetId": "45dd9e34-3e5b-4f31-ace0-c9151e2adecd",
+    "projectId": "7e0d8706-7e70-4089-8e13-46719a4c79b2",
+    "organizationId": "2475029114010",
+    "versionId": "d6e24a63-bf0b-454f-83f8-b67a8f36aac7",
+    "sequenceNumber": 1,
+    "updated": "2025-12-08T21:49:55.9460000Z",
+    "timestamp": 1772042312,
+    "checksum": "26c109cf17f74574a957fe935055fe5e",
+    "metaFileChecksum": "55f94e6f8618cafa550a34d7d6d181a7",
+    "metaFileTimestamp": 1772042313,
+    "unityGUID": "c443f63de58b04a4cbe5e557820cdecf"
+}

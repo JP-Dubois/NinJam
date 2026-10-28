@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "Art/Architecture/Prefabs/Door_100x200_01_Prefab_Flipped.prefab",
+    "assetName": "Door_100x200_01_Prefab_Flipped",
+    "assetId": "69837ef80f0aa7d180c42f33",
+    "datasetId": "bb03c618-5ad4-464b-9b61-43c7fc55c575",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "e0bcaafc-4ac9-4750-8085-bf91a7c9662a",
+    "sequenceNumber": 1,
+    "updated": "2026-02-04T17:16:52.5300000Z",
+    "timestamp": 1766421756,
+    "checksum": "badaf2aa07082fe956d6bc2313b11c2a",
+    "metaFileChecksum": "f61af170cb614cb55b35bf23763c13a8",
+    "metaFileTimestamp": 1766421756,
+    "unityGUID": "f40fa4cd3c350d84fae30db5923e2b1c"
+}

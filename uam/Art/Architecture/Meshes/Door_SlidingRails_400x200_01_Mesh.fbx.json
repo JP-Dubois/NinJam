@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "Art/Architecture/Meshes/Door_SlidingRails_400x200_01_Mesh.fbx",
+    "assetName": "Door_SlidingRails_400x200_01_Mesh",
+    "assetId": "6973a08176786785d30e14d3",
+    "datasetId": "e2a168ac-9552-4fdc-9753-b2c3346c69c4",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "256a0d4a-c93d-4090-b47a-616731ee0a4c",
+    "sequenceNumber": 2,
+    "updated": "2026-02-04T17:16:52.0990000Z",
+    "timestamp": 1766421756,
+    "checksum": "5d28e51c80a7191fee86d058ebd75561",
+    "metaFileChecksum": "e054e99ea147347f06bb4ab8097649f8",
+    "metaFileTimestamp": 1766421756,
+    "unityGUID": "ccb2f8f89415f03448d87c3127ef09ee"
+}
