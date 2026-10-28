@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "Art/Architecture/Prefabs/Nakabashira_01_Prefab.prefab",
+    "assetName": "Nakabashira_01_Prefab",
+    "assetId": "69837ef8e67e5f3d4cc0d79c",
+    "datasetId": "27876737-3e02-4f11-9771-ffe67a554a45",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "4c07b25c-130b-4f65-8f13-5d1807607c89",
+    "sequenceNumber": 1,
+    "updated": "2026-02-04T17:16:54.7910000Z",
+    "timestamp": 1766421756,
+    "checksum": "058f16d6c441185e080c1a5e617be645",
+    "metaFileChecksum": "9775b814e59b778e148333b4b49fc614",
+    "metaFileTimestamp": 1766421756,
+    "unityGUID": "931274b6e11055840999d94e807d8cd3"
+}

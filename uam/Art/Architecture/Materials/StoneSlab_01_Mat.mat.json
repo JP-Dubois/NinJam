@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "Art/Architecture/Materials/StoneSlab_01_Mat.mat",
+    "assetName": "StoneSlab_01_Mat",
+    "assetId": "696960882e5ab8ef61fe97cf",
+    "datasetId": "d24f4fc8-98d2-4006-8ab6-06cd739d7a29",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "6efa8cfe-5917-4a1e-8291-f2f98ac4cd62",
+    "sequenceNumber": 1,
+    "updated": "2026-01-15T21:47:59.4470000Z",
+    "timestamp": 1766421756,
+    "checksum": "3bdae88cc5d3763b9b9c9b3fa8709eb8",
+    "metaFileChecksum": "9bae850a63c0e3a62e53da795b6b8b3a",
+    "metaFileTimestamp": 1766421756,
+    "unityGUID": "a37b5101102b57947a3d0deadeee42ee"
+}

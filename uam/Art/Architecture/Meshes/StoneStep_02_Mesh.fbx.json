@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "Art/Architecture/Meshes/StoneStep_02_Mesh.fbx",
+    "assetName": "StoneStep_02_Mesh",
+    "assetId": "69790805a810f1f0ec56fde5",
+    "datasetId": "834f9235-6874-4da9-95c8-865c2b5e7a62",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "f8f06e32-2f5a-47c4-b807-dc26568b25eb",
+    "sequenceNumber": 1,
+    "updated": "2026-01-27T18:51:48.5030000Z",
+    "timestamp": 1766421756,
+    "checksum": "29af3663888e7545224fe127f7a9b5f9",
+    "metaFileChecksum": "99920f2bb0a70621e77960895cf735ce",
+    "metaFileTimestamp": 1766421756,
+    "unityGUID": "e68c4c057ff58934294b5f2915257ac3"
+}

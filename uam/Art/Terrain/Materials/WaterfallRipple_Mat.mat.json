@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "Art/Terrain/Materials/WaterfallRipple_Mat.mat",
+    "assetName": "WaterfallRipple_Mat",
+    "assetId": "699486e1050332065420a72f",
+    "datasetId": "43f51369-5e60-44f6-8248-80d523c6c084",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "8bd6f6e7-fce8-47f2-94e9-dc2ef5edfc77",
+    "sequenceNumber": 1,
+    "updated": "2026-02-17T15:19:14.1920000Z",
+    "timestamp": 1766421756,
+    "checksum": "599d3faac4c961f23a4801073b034525",
+    "metaFileChecksum": "fb58425be59e2c01ccdb507af28b416d",
+    "metaFileTimestamp": 1766421756,
+    "unityGUID": "19f7ea3cf2ce7d241b710b40982d4144"
+}

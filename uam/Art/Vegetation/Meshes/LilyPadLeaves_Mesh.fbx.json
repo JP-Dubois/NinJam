@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "Art/Vegetation/Meshes/LilyPadLeaves_Mesh.fbx",
+    "assetName": "LilyPadLeaves_Mesh",
+    "assetId": "6996092c5460d991897a1c71",
+    "datasetId": "dc7f14ff-8177-448a-b9e5-5980e27cf185",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "eb80249c-2de9-4f01-a81a-6a2c9b4a6150",
+    "sequenceNumber": 1,
+    "updated": "2026-02-18T18:47:14.1370000Z",
+    "timestamp": 1766421756,
+    "checksum": "b12a356f9c4f9fc18574cdbab89f9d98",
+    "metaFileChecksum": "1154d05250d096f2ffc36816330c19fd",
+    "metaFileTimestamp": 1766421756,
+    "unityGUID": "ee34f292b510d824491a81c5ea95f8e0"
+}

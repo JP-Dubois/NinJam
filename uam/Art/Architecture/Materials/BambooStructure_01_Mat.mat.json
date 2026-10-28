@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "Art/Architecture/Materials/BambooStructure_01_Mat.mat",
+    "assetName": "BambooStructure_01_Mat",
+    "assetId": "69696088070c93cb454d7dbe",
+    "datasetId": "c0df0b71-88e0-4569-8653-04e7c855a988",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "385346e4-eccf-4663-b325-3842ee34fd51",
+    "sequenceNumber": 1,
+    "updated": "2026-01-15T21:47:59.6620000Z",
+    "timestamp": 1766421756,
+    "checksum": "dfe7039294d503f0f90460d64764fca9",
+    "metaFileChecksum": "8748de3c4886f789cbb92facddb15a43",
+    "metaFileTimestamp": 1766421756,
+    "unityGUID": "5131871fce49db2448a3e3c9f0d5dc7a"
+}

@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "Art/Terrain/Prefabs/Stone_Walkway_02_Prefab.prefab",
+    "assetName": "Stone_Walkway_02_Prefab",
+    "assetId": "6995f613e67e5f3d4cc4214f",
+    "datasetId": "e61af73f-e3ec-4ce6-92d8-ad4ba8d7ed15",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "412807fa-5a3f-4585-8bc7-b1c8491057a7",
+    "sequenceNumber": 1,
+    "updated": "2026-02-18T17:27:28.7660000Z",
+    "timestamp": 1766421756,
+    "checksum": "6c34f7e33728f7637d3f5576c35a6b90",
+    "metaFileChecksum": "24c7ab3e03b87f05f1dace64a31ffe3c",
+    "metaFileTimestamp": 1766421756,
+    "unityGUID": "5e0dc74544ff0aa4386efb4778c4ec39"
+}

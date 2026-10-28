@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "Art/Vegetation/Textures/Knot_T_A.png",
+    "assetName": "Knot_T_A",
+    "assetId": "6995feb6426fa794195692b6",
+    "datasetId": "4e839f62-f8bd-4cf4-8702-48eb37107386",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "bb501e4c-9bd3-4cbf-86fb-2844a7677731",
+    "sequenceNumber": 1,
+    "updated": "2026-02-18T18:02:39.7100000Z",
+    "timestamp": 1766421756,
+    "checksum": "ee54ae582c8d71eb9470098f646ce049",
+    "metaFileChecksum": "9fb255452e299bf3c461c1bbfda11ab6",
+    "metaFileTimestamp": 1766421756,
+    "unityGUID": "aa5b0a7aa738dab44b21cac8a04a97ba"
+}

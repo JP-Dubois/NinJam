@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "Art/Vegetation/Meshes/BambooSeedling_Mat.fbx",
+    "assetName": "BambooSeedling_Mat",
+    "assetId": "6996092c823435b2b27a01d2",
+    "datasetId": "c39866ca-7ab3-4d9a-9313-681da96d9d03",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "3e884b6e-0d21-4f73-935c-b93159f2d50b",
+    "sequenceNumber": 1,
+    "updated": "2026-02-18T18:47:19.0860000Z",
+    "timestamp": 1766421756,
+    "checksum": "d03600fb04451151623ac29f92ce0855",
+    "metaFileChecksum": "3729139706701f584267a806ea15104f",
+    "metaFileTimestamp": 1766421756,
+    "unityGUID": "65686d4c68643e743b7d6461714cb198"
+}

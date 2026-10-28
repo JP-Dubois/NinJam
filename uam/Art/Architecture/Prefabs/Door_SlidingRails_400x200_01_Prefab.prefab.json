@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "Art/Architecture/Prefabs/Door_SlidingRails_400x200_01_Prefab.prefab",
+    "assetName": "Door_SlidingRails_400x200_01_Prefab",
+    "assetId": "69837ef88504196f74fac976",
+    "datasetId": "388a280b-b544-4867-aea6-0300d1c69627",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "9578e690-7801-460a-b323-ef63fd163c19",
+    "sequenceNumber": 1,
+    "updated": "2026-02-04T17:16:52.8220000Z",
+    "timestamp": 1766421756,
+    "checksum": "c8fb57b8a09a753a9ba221e0d5994ae8",
+    "metaFileChecksum": "adf5b1c9c34aaf36ca993dfd64263c42",
+    "metaFileTimestamp": 1766421756,
+    "unityGUID": "152c91511bb38db4ab7a3c4dce746976"
+}

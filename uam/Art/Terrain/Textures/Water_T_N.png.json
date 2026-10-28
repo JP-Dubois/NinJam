@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "Art/Terrain/Textures/Water_T_N.png",
+    "assetName": "Water_T_N",
+    "assetId": "69695fdf3a43c3d7d39b4643",
+    "datasetId": "bae44973-34b1-4601-bfc9-63960d2609aa",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "8278286c-ec0d-4a3d-b692-fbefa4d5d1cb",
+    "sequenceNumber": 5,
+    "updated": "2026-02-17T15:19:12.7600000Z",
+    "timestamp": 1770835119,
+    "checksum": "8a8655de26150f72e1100c44e3d26b59",
+    "metaFileChecksum": "dc02237d0735f5eb3a8c22d8d17cef59",
+    "metaFileTimestamp": 1770835118,
+    "unityGUID": "dd444bbd1a5706d44a4dd972e16eeb37"
+}

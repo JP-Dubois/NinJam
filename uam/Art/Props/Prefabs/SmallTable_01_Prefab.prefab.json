@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "SmallTable_01_Prefab.prefab",
+    "assetName": "SmallTable_01_Prefab",
+    "assetId": "6989ff47771daef4cf4082d8",
+    "datasetId": "83fb0ca7-8dbd-4eb9-b523-8bc1fea6a049",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "edb52be7-0b6a-4f6b-8f3b-6348c6e128e1",
+    "sequenceNumber": 1,
+    "updated": "2026-02-09T15:37:52.5910000Z",
+    "timestamp": 1766421756,
+    "checksum": "a713f45476ce18b14744cbd7b425b32b",
+    "metaFileChecksum": "b1c5b8c3ea4554bfd544efcddd35f423",
+    "metaFileTimestamp": 1766421756,
+    "unityGUID": "451e0316c62a07c4795d7638b341944b"
+}

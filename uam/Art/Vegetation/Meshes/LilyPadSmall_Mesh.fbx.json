@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "Art/Vegetation/Meshes/LilyPadSmall_Mesh.fbx",
+    "assetName": "LilyPadSmall_Mesh",
+    "assetId": "6996092c426fa794195693af",
+    "datasetId": "e10d2c9d-bf1f-480e-bc41-08df254802d3",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "1875c50f-79bc-4c8e-a683-62c8102a3655",
+    "sequenceNumber": 1,
+    "updated": "2026-02-18T18:47:19.0940000Z",
+    "timestamp": 1766421756,
+    "checksum": "d89ff55e2dc7fc70e3bc0bf6d283d9a8",
+    "metaFileChecksum": "1c10669ce1c74f77a2ab35edf76f41ed",
+    "metaFileTimestamp": 1766421756,
+    "unityGUID": "ef2bfb71a723bdf478264e5a38fe7cb1"
+}

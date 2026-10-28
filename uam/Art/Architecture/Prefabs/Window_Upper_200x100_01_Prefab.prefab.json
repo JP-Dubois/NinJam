@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "Art/Architecture/Prefabs/Window_Upper_200x100_01_Prefab.prefab",
+    "assetName": "Window_Upper_200x100_01_Prefab",
+    "assetId": "69837efa480487d30358a75d",
+    "datasetId": "77aacaa7-33a5-4bd0-bc4c-47d673989b3a",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "a5b63a72-0a19-4521-b23a-3f2a673886db",
+    "sequenceNumber": 1,
+    "updated": "2026-02-04T17:17:01.1380000Z",
+    "timestamp": 1766421756,
+    "checksum": "4612b6f1e26176cc962cc352d68bc856",
+    "metaFileChecksum": "f919a65449f211119582f8ee36678ecf",
+    "metaFileTimestamp": 1766421756,
+    "unityGUID": "1efb4662930ad8945acd4aa660cd4cd4"
+}

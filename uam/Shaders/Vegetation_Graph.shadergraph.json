@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "Shaders/Vegetation_Graph.shadergraph",
+    "assetName": "Vegetation_Graph",
+    "assetId": "69695fdf0b666ac742022d29",
+    "datasetId": "51974f4e-9518-4beb-b9b3-10b4afcb3218",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "00db6b86-bca0-43ff-8d4b-ea8aef68d5ef",
+    "sequenceNumber": 1,
+    "updated": "2026-01-15T21:45:09.2850000Z",
+    "timestamp": 1766421756,
+    "checksum": "5d8ae5e1a9b139e94416f653a30fd32e",
+    "metaFileChecksum": "597a8537eecd1684a20404a94f444650",
+    "metaFileTimestamp": 1766421756,
+    "unityGUID": "afd8c55393e7d864899737fad8bd9b47"
+}

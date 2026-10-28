@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "Art/Architecture/Prefabs/Roof_tile_400x800_01_Prefab.prefab",
+    "assetName": "Roof_tile_400x800_01_Prefab",
+    "assetId": "69837ef9de7565c1c795fbf1",
+    "datasetId": "f25d5e0a-5777-455c-93ea-23cf4739ba0f",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "02820854-a4b2-4279-b3b6-ecb5738693b3",
+    "sequenceNumber": 1,
+    "updated": "2026-02-04T17:16:56.5370000Z",
+    "timestamp": 1766421756,
+    "checksum": "4426c079ceb5fb15b457d3f0bd4120c4",
+    "metaFileChecksum": "25416aa5935bbe1df482352a94da1d75",
+    "metaFileTimestamp": 1766421756,
+    "unityGUID": "b9fd1d81aa9817e44bbd5a765bcd4dfc"
+}

@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "Art/Architecture/Materials/PlasterWall_01_Mat.mat",
+    "assetName": "PlasterWall_01_Mat",
+    "assetId": "696a84b3922f2d72de97e167",
+    "datasetId": "96f44a3d-a598-4510-85a1-cace6401dae8",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "b63cebef-87f0-4008-8f1f-c2efa684658f",
+    "sequenceNumber": 2,
+    "updated": "2026-02-19T21:26:26.8250000Z",
+    "timestamp": 1771536368,
+    "checksum": "b443c54643ec8d362303a4ed957984cf",
+    "metaFileChecksum": "d037d1d59feb1615d90d8b8ad4bd73ce",
+    "metaFileTimestamp": 1766421756,
+    "unityGUID": "797c2d8035653644bb8099231152e18d"
+}

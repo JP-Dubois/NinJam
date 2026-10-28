@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "Art/Vegetation/Textures/GardenVegetation_T_A.png",
+    "assetName": "GardenVegetation_T_A",
+    "assetId": "6995feb60b1bef094bfe9a44",
+    "datasetId": "80966426-1efd-4d6d-9594-063a64e8c431",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "7b20d9f7-9633-43b3-ae81-2f474d2cb72b",
+    "sequenceNumber": 1,
+    "updated": "2026-02-18T18:02:43.4680000Z",
+    "timestamp": 1766421756,
+    "checksum": "88fb36528277802c1555a33d4895cb1d",
+    "metaFileChecksum": "cd8bd24b736af2b7b848f01b804be5a2",
+    "metaFileTimestamp": 1766421756,
+    "unityGUID": "1cde2857b5d454240a2021dc9f834a18"
+}

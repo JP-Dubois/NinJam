@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "Art/Architecture/Materials/WashiLight_Mat.mat",
+    "assetName": "WashiLight_Mat",
+    "assetId": "69696088070c93cb454d7dbb",
+    "datasetId": "64e1995a-fb2d-477e-9081-6a869cc22428",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "0e00e201-8eff-47ea-bf0f-1a50e2d689a0",
+    "sequenceNumber": 2,
+    "updated": "2026-02-04T17:16:48.7100000Z",
+    "timestamp": 1766421756,
+    "checksum": "e793dbc788e01b548d45eea81fb91019",
+    "metaFileChecksum": "cbef7e897e9704bbf288797cbbe2d5f0",
+    "metaFileTimestamp": 1766421756,
+    "unityGUID": "80453afecc54696478750ba2202329cb"
+}

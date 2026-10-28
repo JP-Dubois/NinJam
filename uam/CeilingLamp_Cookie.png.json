@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "CeilingLamp_Cookie.png",
+    "assetName": "CeilingLamp_Cookie",
+    "assetId": "6983a9f6402b57623cb88958",
+    "datasetId": "1237352a-d523-45cd-8ca2-6e2c583518e8",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "db5af6f3-2438-46b7-bbb9-708bce3ddd3e",
+    "sequenceNumber": 1,
+    "updated": "2026-02-04T20:20:14.2920000Z",
+    "timestamp": 1766421756,
+    "checksum": "5a105c7c3896ee2b65d14c02f2a7d0dd",
+    "metaFileChecksum": "56922a1920ef72b4f3ff7b6993c84f23",
+    "metaFileTimestamp": 1766421756,
+    "unityGUID": "c0eed94239710c147944dc06c41373b3"
+}

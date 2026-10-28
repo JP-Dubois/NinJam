@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "SmallTable_01_T_Mask.png",
+    "assetName": "SmallTable_01_T_Mask",
+    "assetId": "6983a9f6e67e5f3d4cc0d9d1",
+    "datasetId": "68610aa4-21f6-4833-855b-d48fa6e7d080",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "9a007a6f-7767-4c7c-96f2-a57baf662ffc",
+    "sequenceNumber": 1,
+    "updated": "2026-02-04T20:20:15.7360000Z",
+    "timestamp": 1766421756,
+    "checksum": "8021a3374bc75116fd65652f2c22f1c5",
+    "metaFileChecksum": "f09e048d576c183c692e7432cb9b867d",
+    "metaFileTimestamp": 1766421756,
+    "unityGUID": "391978351e1afcb419015705a2ee193b"
+}

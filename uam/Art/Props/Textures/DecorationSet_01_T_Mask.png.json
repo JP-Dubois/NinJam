@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "Art/Props/Textures/DecorationSet_01_T_Mask.png",
+    "assetName": "DecorationSet_01_T_Mask",
+    "assetId": "6983a9f7062620cbc326c8eb",
+    "datasetId": "b29b5d6c-a09a-44de-9045-5901b8886f43",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "c9c02a21-3663-4aad-b604-bc9e94bff0c6",
+    "sequenceNumber": 2,
+    "updated": "2026-02-24T19:54:03.2710000Z",
+    "timestamp": 1766421756,
+    "checksum": "8c619b37ec84352a5ad7fb529063bc51",
+    "metaFileChecksum": "f96c0cbc6cd674e22241b24f9eb72311",
+    "metaFileTimestamp": 1766421756,
+    "unityGUID": "c79dc170df3567547a1af9907b391045"
+}

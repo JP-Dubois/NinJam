@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "Art/Architecture/Prefabs/WoodenSupport_15x80_01_Prefab.prefab",
+    "assetName": "WoodenSupport_15x80_01_Prefab",
+    "assetId": "69837efae67e5f3d4cc0d7e2",
+    "datasetId": "d527e0d2-a663-46ee-9c7c-74390a660557",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "eaa0162a-6707-4065-b823-754d4a62179a",
+    "sequenceNumber": 1,
+    "updated": "2026-02-04T17:17:03.7670000Z",
+    "timestamp": 1766421756,
+    "checksum": "25fa9055621e85857879e556e5867236",
+    "metaFileChecksum": "4765e6da88a39c9eb724c246d45d1b1c",
+    "metaFileTimestamp": 1766421756,
+    "unityGUID": "f5efa173428163543b5a592ab1491dde"
+}

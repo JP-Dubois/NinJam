@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "Art/Architecture/Textures/BambooStructure_01_T_A.png",
+    "assetName": "BambooStructure_01_T_A",
+    "assetId": "69696061a0219ad2f6a9d6ab",
+    "datasetId": "22274959-4257-427a-be67-94cf73d0c93a",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "9484b0f9-65c0-4e63-8deb-cdd29407df1d",
+    "sequenceNumber": 1,
+    "updated": "2026-01-15T21:47:21.7250000Z",
+    "timestamp": 1766421756,
+    "checksum": "32358f24d5f9da4b7d9d3d8e5aa8db5a",
+    "metaFileChecksum": "64210de4cea8aa9c4e57f406e28a7dd4",
+    "metaFileTimestamp": 1766421756,
+    "unityGUID": "0518673df12dd1c4f9bb668f48402b67"
+}

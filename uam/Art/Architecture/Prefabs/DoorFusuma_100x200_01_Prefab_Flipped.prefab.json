@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "Art/Architecture/Prefabs/DoorFusuma_100x200_01_Prefab_Flipped.prefab",
+    "assetName": "DoorFusuma_100x200_01_Prefab_Flipped",
+    "assetId": "69837ef80b1bef094bfb519c",
+    "datasetId": "9e4a9bb7-b702-4a8e-aa85-f5d1ae0a9624",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "787e9862-aa92-49d1-b2d5-6ae9288ee3f6",
+    "sequenceNumber": 1,
+    "updated": "2026-02-04T17:16:52.5960000Z",
+    "timestamp": 1766421756,
+    "checksum": "d5d9e78527eaa0b903e4337dac738118",
+    "metaFileChecksum": "03fd9ab993efcc55449464767fa20756",
+    "metaFileTimestamp": 1766421756,
+    "unityGUID": "68de883e65fe45547a661f63c3bcdc14"
+}

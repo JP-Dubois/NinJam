@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "Environment/Vegetation/Misc/Textures/Wind_Noise.tif",
+    "assetName": "Wind_Noise.tif",
+    "assetId": "6937460c870d912bc2853a19",
+    "datasetId": "2a490ce5-80be-4144-98ee-1a90c90de5ef",
+    "projectId": "7e0d8706-7e70-4089-8e13-46719a4c79b2",
+    "organizationId": "2475029114010",
+    "versionId": "e6bcc302-9314-47b5-a387-42d6f402fb00",
+    "sequenceNumber": 1,
+    "updated": "2025-12-08T21:49:55.4320000Z",
+    "timestamp": 1772042312,
+    "checksum": "d2c3934fdd9830c2e56b2b4753442445",
+    "metaFileChecksum": "f2272a6cd8b5de3525c6c04975c7349b",
+    "metaFileTimestamp": 1772042313,
+    "unityGUID": "36543e1ca8fcf4d10b32882824901b74"
+}

@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "Art/Terrain/Meshes/Ground_Gravels_01_Mesh.fbx",
+    "assetName": "Ground_Gravels_01_Mesh",
+    "assetId": "6994b9713824273a54c1b1c3",
+    "datasetId": "e31a93b5-bf49-4753-9a3a-ad04275df1cb",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "5297ff26-e17a-427a-ba6e-ccf81066a75b",
+    "sequenceNumber": 1,
+    "updated": "2026-02-17T18:54:52.0650000Z",
+    "timestamp": 1766421756,
+    "checksum": "6e3e440ffb1261a9b772f4339fa90b50",
+    "metaFileChecksum": "436c72c77ab132a61148f7ab47188968",
+    "metaFileTimestamp": 1766421756,
+    "unityGUID": "8a52b4ad72d7dd546ab2600e6204200a"
+}

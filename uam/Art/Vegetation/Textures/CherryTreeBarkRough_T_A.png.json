@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "Art/Vegetation/Textures/CherryTreeBarkRough_T_A.png",
+    "assetName": "CherryTreeBarkRough_T_A",
+    "assetId": "6995feb6823435b2b27a012e",
+    "datasetId": "36fde2da-96c4-4dba-acb6-3e2bf989bc94",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "66212f15-c7cc-4bbd-966c-64e40230fb8b",
+    "sequenceNumber": 1,
+    "updated": "2026-02-18T18:02:41.6090000Z",
+    "timestamp": 1766421756,
+    "checksum": "bdbe7f7ba504891bf554ea27c1d5ecaf",
+    "metaFileChecksum": "c7d09223293be6aa2c60138f3f66db45",
+    "metaFileTimestamp": 1766421756,
+    "unityGUID": "df4a999aa2fc57640847a272573e065b"
+}

@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "SmallTable_01_Mesh.fbx",
+    "assetName": "SmallTable_01_Mesh",
+    "assetId": "6989feb5be70a1117fa1fae1",
+    "datasetId": "067b47a4-e0fb-41b8-8aa9-a4ebd7db0671",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "8efdc531-b6ce-4637-81e2-21e6a613d026",
+    "sequenceNumber": 1,
+    "updated": "2026-02-09T15:35:27.9830000Z",
+    "timestamp": 1766421756,
+    "checksum": "fc9adeb8b4879d79ecbe2a2c2f216553",
+    "metaFileChecksum": "e2096cb6f8671e6efc2ff3997b61a481",
+    "metaFileTimestamp": 1766421756,
+    "unityGUID": "3d0f730ca82b0924eb47ac121978dd78"
+}

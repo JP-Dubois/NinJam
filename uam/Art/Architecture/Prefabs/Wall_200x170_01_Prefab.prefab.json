@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "Art/Architecture/Prefabs/Wall_200x170_01_Prefab.prefab",
+    "assetName": "Wall_200x170_01_Prefab",
+    "assetId": "69837ef98504196f74fac9b4",
+    "datasetId": "6e6e0292-a420-4e38-90ce-d6b678f4ad7b",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "fadfaf68-556a-4fd7-be29-f5367cbf9143",
+    "sequenceNumber": 1,
+    "updated": "2026-02-04T17:16:59.3740000Z",
+    "timestamp": 1766421756,
+    "checksum": "d165dbe4f3793b7a7bdef8d7dae01923",
+    "metaFileChecksum": "5f75c50c412f01a654fd7d2fa8fd8092",
+    "metaFileTimestamp": 1766421756,
+    "unityGUID": "e4f829552ff027340afbaed5e87ba9d9"
+}

@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "Art/Terrain/Prefabs/TerrainDecals.prefab",
+    "assetName": "TerrainDecals",
+    "assetId": "6995f613cd7f11fe20446e00",
+    "datasetId": "ddacd68c-bbf9-4c8e-89e2-1d7437609b34",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "bf1cc7eb-44c2-42bf-8a56-43769ce765e8",
+    "sequenceNumber": 1,
+    "updated": "2026-02-18T17:27:26.6290000Z",
+    "timestamp": 1766421756,
+    "checksum": "05fb5e2f51efbe31d73eda846e4ea9c4",
+    "metaFileChecksum": "5976ab0fffce2cabbe7203b141e27760",
+    "metaFileTimestamp": 1766421756,
+    "unityGUID": "41be1f5edfdcc5943a3cd8adb6e1b1d8"
+}

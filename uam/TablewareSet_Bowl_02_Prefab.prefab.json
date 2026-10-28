@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "TablewareSet_Bowl_02_Prefab.prefab",
+    "assetName": "TablewareSet_Bowl_02_Prefab",
+    "assetId": "6989ff47bd24653398d4e1cf",
+    "datasetId": "82f906da-5587-42f4-9548-a3e84d2c5392",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "59beefe0-7617-43d9-ba79-c80c26f317f1",
+    "sequenceNumber": 1,
+    "updated": "2026-02-09T15:37:52.4260000Z",
+    "timestamp": 1766421756,
+    "checksum": "6549d474700d2e13a99e50a2def71cf9",
+    "metaFileChecksum": "28014b5cb6043868085d6434ba79c262",
+    "metaFileTimestamp": 1766421756,
+    "unityGUID": "fa86c19cc5fe59d4daa1dd0eaac45f2e"
+}

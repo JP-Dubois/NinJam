@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "Art/Terrain/Meshes/Tower_02_Mesh.fbx",
+    "assetName": "Tower_02_Mesh",
+    "assetId": "6994b9713b3d502a72a17c41",
+    "datasetId": "dc0bacc6-14c9-4c75-9568-3a1d8f24c8ef",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "dd772ae3-c80a-4f9a-b97e-935a59828b5e",
+    "sequenceNumber": 1,
+    "updated": "2026-02-17T18:54:52.2060000Z",
+    "timestamp": 1766421756,
+    "checksum": "9ccf0779ad57d11823dc067134bf91cc",
+    "metaFileChecksum": "95f7ae551e6850a297ac47a7978b25f7",
+    "metaFileTimestamp": 1766421756,
+    "unityGUID": "b4a6fba9a9bf37c449733c19cba4af56"
+}

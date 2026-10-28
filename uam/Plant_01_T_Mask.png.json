@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "Plant_01_T_Mask.png",
+    "assetName": "Plant_01_T_Mask",
+    "assetId": "6983a9f60b1bef094bfb5429",
+    "datasetId": "9c1645d4-c7ca-4a84-adf5-7ffdee13c64c",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "91bafb1e-dc2c-4245-bef3-4e01b18196a3",
+    "sequenceNumber": 1,
+    "updated": "2026-02-04T20:20:25.3580000Z",
+    "timestamp": 1766421756,
+    "checksum": "c8edc6e0ec9592b09af3b89d00a79945",
+    "metaFileChecksum": "f1525e285943f71a035d397f10ee1d58",
+    "metaFileTimestamp": 1766421756,
+    "unityGUID": "fa6ee49f480da594aa4ca6cd54ff7c80"
+}

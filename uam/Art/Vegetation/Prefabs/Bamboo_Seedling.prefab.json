@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "Art/Vegetation/Prefabs/Bamboo_Seedling.prefab",
+    "assetName": "Bamboo_Seedling",
+    "assetId": "69960974cd7f11fe20446fab",
+    "datasetId": "168a7976-8c03-4f89-a487-49161bea01ce",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "52c92e43-2972-4257-a063-231c0f94dbfc",
+    "sequenceNumber": 1,
+    "updated": "2026-02-18T18:48:30.3260000Z",
+    "timestamp": 1766421756,
+    "checksum": "943c9874345c633d83ce02c072784473",
+    "metaFileChecksum": "b283e4ac6652f4f31d4dd743a80c5919",
+    "metaFileTimestamp": 1766421756,
+    "unityGUID": "ce260bf77f626ef4c849d5350b8d125a"
+}

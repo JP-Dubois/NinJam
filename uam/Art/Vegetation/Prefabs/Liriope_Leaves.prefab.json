@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "Art/Vegetation/Prefabs/Liriope_Leaves.prefab",
+    "assetName": "Liriope_Leaves",
+    "assetId": "699609741e5c67c8f3876127",
+    "datasetId": "82bc60ea-82c2-496c-b636-a18c624b052c",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "2e1e71e8-6f60-4096-8387-35d5c4d0dda7",
+    "sequenceNumber": 1,
+    "updated": "2026-02-18T18:48:28.7760000Z",
+    "timestamp": 1766421756,
+    "checksum": "ae27dda6a7e8a87b6a603df4b360c3a7",
+    "metaFileChecksum": "adbba5cbbfe753609885b985b3fb911b",
+    "metaFileTimestamp": 1766421756,
+    "unityGUID": "16d99a8499ec2624095be4ad38dd291e"
+}

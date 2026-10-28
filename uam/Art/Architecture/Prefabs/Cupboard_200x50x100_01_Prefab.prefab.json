@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "Art/Architecture/Prefabs/Cupboard_200x50x100_01_Prefab.prefab",
+    "assetName": "Cupboard_200x50x100_01_Prefab",
+    "assetId": "69837ef75f52cce1adb4d9d1",
+    "datasetId": "46dae7c3-55b2-4be2-9e91-82708f1e4ec9",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "4ea30542-d66d-403a-9d1d-66ba17e3aae3",
+    "sequenceNumber": 1,
+    "updated": "2026-02-04T17:16:50.2380000Z",
+    "timestamp": 1766421756,
+    "checksum": "f76994c767424554220ad09cbd16c093",
+    "metaFileChecksum": "ea6887c0a60b0c237c63fcdbbf76b6b3",
+    "metaFileTimestamp": 1766421756,
+    "unityGUID": "a4f2b32a231c7f442b3e65b9c07bacad"
+}

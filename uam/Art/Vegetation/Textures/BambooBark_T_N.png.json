@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "Art/Vegetation/Textures/BambooBark_T_N.png",
+    "assetName": "BambooBark_T_N",
+    "assetId": "6995feb60b1bef094bfe9a41",
+    "datasetId": "a585e11b-b9ea-4b0c-bec3-8c4888856a88",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "22588450-4ea6-4940-b64c-f6376c5af0e8",
+    "sequenceNumber": 1,
+    "updated": "2026-02-18T18:02:39.6990000Z",
+    "timestamp": 1766421756,
+    "checksum": "df73f240a10329c2066eade31c2c861c",
+    "metaFileChecksum": "6a598ef5808ab6539a75bffddb2fb8b7",
+    "metaFileTimestamp": 1766421756,
+    "unityGUID": "a1d6c875d8dcb464f9f1aa95caafcf52"
+}

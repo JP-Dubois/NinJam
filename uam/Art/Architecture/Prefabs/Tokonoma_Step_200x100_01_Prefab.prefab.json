@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "Art/Architecture/Prefabs/Tokonoma_Step_200x100_01_Prefab.prefab",
+    "assetName": "Tokonoma_Step_200x100_01_Prefab",
+    "assetId": "69837ef90f0aa7d180c42f67",
+    "datasetId": "8ddb9694-a872-4ec1-ac14-208ada2a852c",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "05351a62-72c4-480a-9830-f23de531c710",
+    "sequenceNumber": 1,
+    "updated": "2026-02-04T17:16:58.6230000Z",
+    "timestamp": 1766421756,
+    "checksum": "1e0a2d1ee3b1c637bc5761a4de0e29a7",
+    "metaFileChecksum": "90479bdae15c5620274685780882a0c1",
+    "metaFileTimestamp": 1766421756,
+    "unityGUID": "63789d92d2a79ee4ead39172f6fc43de"
+}

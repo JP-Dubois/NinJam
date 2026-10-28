@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "Art/Props/Materials/LanternSet_01_Mat.mat",
+    "assetName": "LanternSet_01_Mat",
+    "assetId": "6983aa20c97a66f5bf122f17",
+    "datasetId": "7cea290a-107a-40dd-808f-a93f8bca7acd",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "70ecaa63-ffbd-4d06-896e-c39b8a3ff30a",
+    "sequenceNumber": 4,
+    "updated": "2026-02-24T22:03:35.4720000Z",
+    "timestamp": 1771968144,
+    "checksum": "10d504e93b434b302c7c053313e93c76",
+    "metaFileChecksum": "5e67a6fc3bb095c48277e9b2c71c7de1",
+    "metaFileTimestamp": 1771964527,
+    "unityGUID": "4c782bd9a28493f45be777958580d2c0"
+}

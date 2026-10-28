@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "DecorationSet_Plates_01_Prefab.prefab",
+    "assetName": "DecorationSet_Plates_01_Prefab",
+    "assetId": "6989ff48be70a1117fa1fb38",
+    "datasetId": "da4ce8d9-6df0-4bd3-8bee-eb2db6b2ad9d",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "16641da6-7fdd-4474-8f46-82029ed66cd6",
+    "sequenceNumber": 1,
+    "updated": "2026-02-09T15:37:52.4510000Z",
+    "timestamp": 1766421756,
+    "checksum": "b13d51b446112419a7f9fb8890f71e79",
+    "metaFileChecksum": "7c352461fe6f304d78c8daf90c414e5c",
+    "metaFileTimestamp": 1766421756,
+    "unityGUID": "2390ad7343780ce4db8264e01794ef17"
+}

@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "Art/Architecture/Materials/WoodPlank_01_MAT.mat",
+    "assetName": "WoodPlank_01_MAT",
+    "assetId": "696960886657f87cfa3c3554",
+    "datasetId": "531105b4-4f5e-49c9-ba1b-724c660fb03c",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "6d8b2d9e-ec2e-4cb2-9d2d-4a925ca5fffa",
+    "sequenceNumber": 1,
+    "updated": "2026-01-15T21:47:59.3450000Z",
+    "timestamp": 1766421756,
+    "checksum": "5ce89910e518a287fd817b07daa6a358",
+    "metaFileChecksum": "3bbcf94bfc6ba73fd759961b59394bf7",
+    "metaFileTimestamp": 1766421756,
+    "unityGUID": "6eaca43113c33b54ebc04249a1642489"
+}

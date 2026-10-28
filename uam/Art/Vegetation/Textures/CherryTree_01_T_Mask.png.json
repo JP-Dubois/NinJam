@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "Art/Vegetation/Textures/CherryTree_01_T_Mask.png",
+    "assetName": "CherryTree_01_T_Mask",
+    "assetId": "6995feb64d7d76525b18d06b",
+    "datasetId": "c620c7f7-f566-4d60-bc61-01e30f7d8486",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "677787d8-7e45-47c9-9961-2bd8af516f51",
+    "sequenceNumber": 1,
+    "updated": "2026-02-18T18:02:39.2100000Z",
+    "timestamp": 1766421756,
+    "checksum": "95d3d0bf22246201d8fbaa2f4a8c1676",
+    "metaFileChecksum": "a79ac85db4ef8954f9f07b710e1c5b86",
+    "metaFileTimestamp": 1766421756,
+    "unityGUID": "37edd4ab13f89c04d851333edbe084e4"
+}

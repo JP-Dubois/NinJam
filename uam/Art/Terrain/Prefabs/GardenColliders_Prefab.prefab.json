@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "Art/Terrain/Prefabs/GardenColliders_Prefab.prefab",
+    "assetName": "GardenColliders_Prefab",
+    "assetId": "6995f6134d7d76525b18d004",
+    "datasetId": "7080f1e6-141c-474b-bd4a-11dea559e2a4",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "f5382259-c9fd-4b3b-8faa-7f4b0f880837",
+    "sequenceNumber": 1,
+    "updated": "2026-02-18T17:27:26.4350000Z",
+    "timestamp": 1766421756,
+    "checksum": "e32dfd7628cab025bc5a0d41d2f4c1a4",
+    "metaFileChecksum": "2da6d5dc73e84758bc352c7fe5cdb8ef",
+    "metaFileTimestamp": 1766421756,
+    "unityGUID": "32991606dd9d07c449508b5b00e7535b"
+}

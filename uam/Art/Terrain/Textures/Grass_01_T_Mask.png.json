@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "Art/Terrain/Textures/Grass_01_T_Mask.png",
+    "assetName": "Grass_01_T_Mask",
+    "assetId": "698cccffbe4c2da2f0022fbc",
+    "datasetId": "749f5561-7371-4f91-a052-c0f5f0196b2e",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "14543f26-a388-440e-b627-6a6d122a7cae",
+    "sequenceNumber": 1,
+    "updated": "2026-02-11T18:40:10.6160000Z",
+    "timestamp": 1766421756,
+    "checksum": "1780db3c6a2205522991a27cd70a7749",
+    "metaFileChecksum": "a1fd8c9e27b2842e2fefe5ccb42a24eb",
+    "metaFileTimestamp": 1766421756,
+    "unityGUID": "9b4e4b5b426f4db439897a2e39cf9c55"
+}

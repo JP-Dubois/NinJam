@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "Art/Architecture/Meshes/StoneSlab_01_Mesh.fbx",
+    "assetName": "StoneSlab_01_Mesh",
+    "assetId": "69790806a810f1f0ec56fdf5",
+    "datasetId": "6ef6a41c-0e7b-4b5a-9c72-275e5b94cb45",
+    "projectId": "29eb8671-3397-4c04-8e1e-8ae1b1fcc255",
+    "organizationId": "2475029114010",
+    "versionId": "778a9134-b4b7-473e-b5e2-5a6cf3628077",
+    "sequenceNumber": 1,
+    "updated": "2026-01-27T18:51:52.3040000Z",
+    "timestamp": 1766421756,
+    "checksum": "e1f2a30d6ae7dabaa75ba080271e0fdf",
+    "metaFileChecksum": "22512c58f9fdc9de01ddb6a9f20d59d5",
+    "metaFileTimestamp": 1766421756,
+    "unityGUID": "49ce13b26beefe3488e28fda52859d74"
+}
