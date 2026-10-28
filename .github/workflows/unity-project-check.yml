@@ -1,0 +1,49 @@
+# Guards the two things Unity Pipeline's Project Service needs before it will
+# accept a revision. Both have already gone missing here without anyone noticing
+# until a workbench create failed, so check them on the commit instead:
+#
+#   - ProjectSettings/ProjectVersion.txt — "a workbench is created from a Unity
+#     project that declares its editor version". It was deleted once by a commit
+#     and once by a merge, which resolved delete-vs-unmodified in favour of the
+#     delete and so raised no conflict.
+#   - Packages/manifest.json — the package set the import resolves against.
+#
+# This does not compile the project; that needs a licensed Editor (see game-ci).
+name: Unity project shape
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: ProjectVersion.txt declares an editor version
+        run: |
+          f=ProjectSettings/ProjectVersion.txt
+          if [ ! -f "$f" ]; then
+            echo "::error file=$f::Missing. Project Service refuses a revision that does not declare its editor version, so no workbench can be created from this commit. Restore it from a commit that has it, or open the project in the Editor and commit the file it writes."
+            exit 1
+          fi
+          if ! grep -q '^m_EditorVersion:' "$f"; then
+            echo "::error file=$f::No m_EditorVersion line — the file is present but does not declare a version."
+            exit 1
+          fi
+          grep '^m_EditorVersion:' "$f"
+
+      - name: Packages/manifest.json is valid JSON
+        run: |
+          f=Packages/manifest.json
+          if [ ! -f "$f" ]; then
+            echo "::error file=$f::Missing. The import has no package set to resolve against."
+            exit 1
+          fi
+          python3 -c "import json; json.load(open('$f'))" 2>/dev/null || {
+            echo "::error file=$f::Not valid JSON."
+            exit 1
+          }
+          echo "OK"
