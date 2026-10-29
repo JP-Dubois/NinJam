@@ -44,6 +44,27 @@ namespace JpPipelineTest.ScenePreview
 
         void Start() => Send("ready");
 
+        // The preview has no player control: it must never hide or lock the cursor. In WebGL a locked cursor is a
+        // browser pointer lock on the canvas, and the cursor disappears over the whole dashboard until Esc.
+        void LateUpdate()
+        {
+            if (Cursor.lockState != CursorLockMode.None) Cursor.lockState = CursorLockMode.None;
+            if (!Cursor.visible) Cursor.visible = true;
+        }
+
+        /// <summary>
+        /// Starter Assets-style input scripts (FirstPersonInputs, StarterAssetsInputs…) lock the cursor on focus
+        /// through a public <c>cursorLocked</c> field: turn it off in whatever the scene brings.
+        /// </summary>
+        static void ReleaseCursorLockers()
+        {
+            foreach (var behaviour in FindObjectsByType<MonoBehaviour>(FindObjectsInactive.Include, FindObjectsSortMode.None))
+            {
+                var field = behaviour.GetType().GetField("cursorLocked");
+                if (field != null && field.FieldType == typeof(bool)) field.SetValue(behaviour, false);
+            }
+        }
+
         /// <summary>Loads the scene in the AssetBundle at <paramref name="url"/>, replacing the shown one.</summary>
         public void Load(string url)
         {
@@ -109,6 +130,7 @@ namespace JpPipelineTest.ScenePreview
             ApplyCamera();
 
             Send("cameras", JsonUtility.ToJson(new CameraList { names = m_VirtualCameras.ConvertAll(c => c.name).ToArray() }));
+            ReleaseCursorLockers();
             Send("loaded", SceneManager.GetActiveScene().name, 1);
         }
 
