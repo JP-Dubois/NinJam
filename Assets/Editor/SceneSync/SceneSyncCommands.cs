@@ -178,7 +178,6 @@ namespace IndusTrial.SceneSync
                 camera = go.TryGetComponent(out Camera cam)
                     ? new { fov = cam.fieldOfView, near = cam.nearClipPlane, far = cam.farClipPlane, main = go.CompareTag("MainCamera"), clear = cam.clearFlags.ToString().ToLowerInvariant(), background = C(cam.backgroundColor) }
                     : null,
-                virtualCamera = VirtualCamera(go),
             });
 
             foreach (Transform child in t) Walk(child, id, nodes, context);
@@ -282,31 +281,6 @@ namespace IndusTrial.SceneSync
             AssetDatabase.TryGetGUIDAndLocalFileIdentifier(asset, out var guid, out long localId)
                 ? $"{guid}:{localId}:{EditorUtility.GetDirtyCount(asset)}"
                 : "scene:" + Id(asset);
-
-        /// <summary>
-        /// A Cinemachine camera on this GameObject (CinemachineCamera, or the legacy CinemachineVirtualCamera):
-        /// its lens, for the browser's camera picker. By reflection, so projects without Cinemachine compile.
-        /// </summary>
-        static object VirtualCamera(GameObject go)
-        {
-            foreach (var behaviour in go.GetComponents<Behaviour>())
-            {
-                if (behaviour == null) continue;
-                var type = behaviour.GetType();
-                if (type.Name != "CinemachineCamera" && type.Name != "CinemachineVirtualCamera") continue;
-                var lens = type.GetField("Lens")?.GetValue(behaviour) ?? type.GetField("m_Lens")?.GetValue(behaviour);
-                float Lens(string name, float fallback) =>
-                    lens?.GetType().GetField(name)?.GetValue(lens) is float value ? value : fallback;
-                return new
-                {
-                    fov = Lens("FieldOfView", 60f),
-                    near = Lens("NearClipPlane", 0.1f),
-                    far = Lens("FarClipPlane", 5000f),
-                    enabled = behaviour.enabled,
-                };
-            }
-            return null;
-        }
 
         static object LightData(GameObject go)
         {
