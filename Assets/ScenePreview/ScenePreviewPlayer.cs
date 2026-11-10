@@ -16,8 +16,8 @@ namespace JpPipelineTest.ScenePreview
     ///
     /// The page drives it with <c>unityInstance.SendMessage("ScenePreview", "Load", url)</c>
     /// and hears back through ScenePreview_Report (Plugins/WebGL/ScenePreview.jslib), as a
-    /// <c>scene-preview</c> window event: ready, downloading, loading, cameras, loaded or error.
-    /// SetCamera picks the shot: see there.
+    /// <c>scene-preview</c> window event: ready, downloading, loading, cameras, loaded, camera-pose or error.
+    /// SetCamera picks the shot: see there. SetCameraPose puts back a pose a camera-pose report gave.
     /// </summary>
     public class ScenePreviewPlayer : MonoBehaviour
     {
@@ -88,7 +88,19 @@ namespace JpPipelineTest.ScenePreview
                     Send("error", $"Downloading the scene failed: {request.error}");
                     yield break;
                 }
+                // A bundle with the files of the one already loaded (this scene again, or a rebuild of it) can't
+                // load beside it: let that one go, keeping what the shown scene uses until the new one replaces it.
+                if (m_Bundle)
+                {
+                    m_Bundle.Unload(false);
+                    m_Bundle = null;
+                }
                 bundle = DownloadHandlerAssetBundle.GetContent(request);
+            }
+            if (!bundle)
+            {
+                Send("error", "The download is not an AssetBundle this player can load");
+                yield break;
             }
 
             var scenes = bundle.GetAllScenePaths();
@@ -105,8 +117,7 @@ namespace JpPipelineTest.ScenePreview
                 Send("loading", scenes[0], load.progress);
                 yield return null;
             }
-            // The previous scene is gone with LoadSceneMode.Single: its bundle can go too.
-            if (m_Bundle) m_Bundle.Unload(true);
+            // The previous scene is gone with LoadSceneMode.Single, and with it what it used from its bundle (let go above).
             m_Bundle = bundle;
             // So is any swapped-in object, and the object it stood in for.
             m_SwapTarget = null;
@@ -126,8 +137,11 @@ namespace JpPipelineTest.ScenePreview
             m_Orbit = camera.GetComponent<OrbitCamera>() ?? camera.gameObject.AddComponent<OrbitCamera>();
             // Whatever drives the camera would fight the orbit controls once the user takes over.
             m_Orbit.TakingOver = () => SetDrivers(false);
+            m_Orbit.InteractionEnded = OnInteractionEnded;
             FindCinemachine();
+            // A pose SetCameraPose restored is applied again: the new scene opens on the same viewpoint.
             ApplyCamera();
+            if (m_CameraId == PoseId) ReportPoseWhenSettled();
 
             Send("cameras", JsonUtility.ToJson(new CameraList { names = m_VirtualCameras.ConvertAll(c => c.name).ToArray() }));
             ReleaseCursorLockers();
@@ -185,7 +199,9 @@ namespace JpPipelineTest.ScenePreview
         public void SetCamera(string id)
         {
             m_CameraId = id;
+            m_HeldPose = null;
             ApplyCamera();
+            ReportPoseWhenSettled();
         }
 
         /// <summary>The earlier name of SetCamera, for pages that only know "game" and "saved".</summary>
@@ -194,6 +210,11 @@ namespace JpPipelineTest.ScenePreview
         void ApplyCamera()
         {
             if (!m_Camera) return;
+            if (m_CameraId == PoseId && m_HeldPose is ViewPose held)
+            {
+                ApplyPose(held);
+                return;
+            }
             m_Orbit.Release();
             var id = m_CameraId ?? "game";
             var pick = id.StartsWith("cm:") && int.TryParse(id.Substring(3), out var index) && index >= 0 && index < m_VirtualCameras.Count ? index : -1;
@@ -259,6 +280,162 @@ namespace JpPipelineTest.ScenePreview
             }
             var position = centre + offset;
             pose = (position, Quaternion.LookRotation(centre - position, Vector3.up));
+            return true;
+        }
+
+        // ── Camera pose: report where the user left the camera, and put it back ──
+
+        const string PoseId = "pose";
+        // Settling: frames the camera must hold still, and the longest wait (a playing timeline never settles).
+        const int SettledFrames = 3;
+        const float MaxSettleTime = 2f;
+
+        /// <summary>A camera-pose report or SetCameraPose message: Unity world space, vertical fov in degrees.</summary>
+        [Serializable]
+        struct CameraPoseMessage { public float[] position; public float[] rotation; public float fov; public float[] pivot; public float distance; }
+
+        struct ViewPose { public Vector3 position; public Quaternion rotation; public float fov; public Vector3 pivot; public float distance; }
+
+        // The pose SetCameraPose restored, kept up to date as the user orbits from it: re-applied by Load.
+        ViewPose? m_HeldPose;
+        Coroutine m_Settling;
+
+        /// <summary>
+        /// Called from JS with a camera-pose report's detail:
+        /// {"position":[x,y,z],"rotation":[x,y,z,w],"fov":f,"pivot":[x,y,z],"distance":d}.
+        /// Stops whatever drives the camera, cuts to that pose and orbits on from pivot and distance. The pose
+        /// stays through Swap, RestoreSwap and Load until SetCamera picks another camera. Sent before a scene
+        /// has loaded, it is applied when the scene loads.
+        /// </summary>
+        public void SetCameraPose(string json)
+        {
+            if (!TryParsePose(json, out var pose, out var problem))
+            {
+                Debug.LogWarning($"[ScenePreview] SetCameraPose ignored: {problem}. Got: {json}");
+                return;
+            }
+            m_HeldPose = pose;
+            m_CameraId = PoseId;
+            ApplyCamera();
+            ReportPoseWhenSettled();
+        }
+
+        void ApplyPose(ViewPose pose)
+        {
+            // As the orbit controls do when the user takes over (the camera's own scripts: the CinemachineBrain),
+            // and the cameras and timelines that would cut away from the pose once the brain is back.
+            SetDrivers(false);
+            foreach (var virtualCamera in m_VirtualCameras)
+                if (virtualCamera) virtualCamera.enabled = false;
+            foreach (var director in m_CameraTimelines)
+                if (director) director.Stop();
+            Place(pose);
+            m_Orbit.Resume(pose.pivot, pose.distance);
+        }
+
+        void Place(ViewPose pose)
+        {
+            m_Camera.fieldOfView = pose.fov;
+            m_Camera.transform.SetPositionAndRotation(pose.position, pose.rotation);
+        }
+
+        void OnInteractionEnded()
+        {
+            if (m_CameraId == PoseId) m_HeldPose = CurrentPose();
+            SendPose();
+        }
+
+        ViewPose CurrentPose()
+        {
+            var (pivot, distance) = m_Orbit.CurrentPivot();
+            var view = m_Camera.transform;
+            return new ViewPose { position = view.position, rotation = view.rotation, fov = m_Camera.fieldOfView, pivot = pivot, distance = distance };
+        }
+
+        void SendPose()
+        {
+            if (!m_Camera) return;
+            var pose = CurrentPose();
+            Send("camera-pose", JsonUtility.ToJson(new CameraPoseMessage
+            {
+                position = new[] { pose.position.x, pose.position.y, pose.position.z },
+                rotation = new[] { pose.rotation.x, pose.rotation.y, pose.rotation.z, pose.rotation.w },
+                fov = pose.fov,
+                pivot = new[] { pose.pivot.x, pose.pivot.y, pose.pivot.z },
+                distance = pose.distance,
+            }));
+        }
+
+        /// <summary>One camera-pose report once the camera holds still: Cinemachine cuts land a frame or two late.</summary>
+        void ReportPoseWhenSettled()
+        {
+            if (!m_Camera) return;
+            if (m_Settling != null) StopCoroutine(m_Settling);
+            m_Settling = StartCoroutine(ReportWhenSettled());
+        }
+
+        IEnumerator ReportWhenSettled()
+        {
+            var deadline = Time.unscaledTime + MaxSettleTime;
+            var last = (m_Camera.transform.position, m_Camera.transform.rotation, m_Camera.fieldOfView);
+            for (var still = 0; still < SettledFrames && Time.unscaledTime < deadline;)
+            {
+                yield return null;
+                // Gone with its scene, or the user took over: their interaction reports instead.
+                if (!m_Camera || m_Orbit.Interacting)
+                {
+                    m_Settling = null;
+                    yield break;
+                }
+                // Hold a restored pose against scripts that only start moving the camera a frame after Load.
+                if (m_CameraId == PoseId && m_HeldPose is ViewPose held) Place(held);
+                var now = (m_Camera.transform.position, m_Camera.transform.rotation, m_Camera.fieldOfView);
+                still = now == last ? still + 1 : 0;
+                last = now;
+            }
+            m_Settling = null;
+            SendPose();
+        }
+
+        static bool TryParsePose(string json, out ViewPose pose, out string problem)
+        {
+            pose = default;
+            CameraPoseMessage message;
+            try
+            {
+                message = JsonUtility.FromJson<CameraPoseMessage>(json);
+            }
+            catch (Exception e)
+            {
+                problem = $"not a JSON object ({e.Message})";
+                return false;
+            }
+            problem = !TryVector(message.position, out pose.position) ? "position must be [x,y,z]"
+                : !TryRotation(message.rotation, out pose.rotation) ? "rotation must be a non-zero quaternion [x,y,z,w]"
+                : !(message.fov > 0f && message.fov < 180f) ? "fov must be between 0 and 180 degrees"
+                : !TryVector(message.pivot, out pose.pivot) ? "pivot must be [x,y,z]"
+                : !(message.distance > 0f && float.IsFinite(message.distance)) ? "distance must be positive"
+                : null;
+            pose.fov = message.fov;
+            pose.distance = message.distance;
+            return problem == null;
+        }
+
+        static bool TryVector(float[] xyz, out Vector3 vector)
+        {
+            vector = xyz is { Length: 3 } ? new Vector3(xyz[0], xyz[1], xyz[2]) : default;
+            return xyz is { Length: 3 } && float.IsFinite(vector.x) && float.IsFinite(vector.y) && float.IsFinite(vector.z);
+        }
+
+        static bool TryRotation(float[] xyzw, out Quaternion rotation)
+        {
+            rotation = default;
+            if (xyzw is not { Length: 4 }) return false;
+            var q = new Vector4(xyzw[0], xyzw[1], xyzw[2], xyzw[3]);
+            var length = q.magnitude;
+            if (!(length > 1e-4f) || !float.IsFinite(length)) return false;
+            q /= length;
+            rotation = new Quaternion(q.x, q.y, q.z, q.w);
             return true;
         }
 

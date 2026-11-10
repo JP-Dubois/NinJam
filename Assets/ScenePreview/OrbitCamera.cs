@@ -8,38 +8,84 @@ namespace JpPipelineTest.ScenePreview
     /// Scene-view style navigation for the preview camera: left drag orbits, right or middle
     /// drag pans, the wheel zooms. Idle until the first input, so whatever drives the camera
     /// (Cinemachine, a saved pose) sets the opening shot; then it takes over from that pose.
+    /// InteractionEnded tells when the user lets go, so the pose can be saved and restored.
     /// </summary>
     public class OrbitCamera : MonoBehaviour
     {
         const float OrbitSpeed = 0.25f;  // degrees per pixel
         const float ZoomStep = 0.1f;     // share of the distance per wheel notch
+        const float WheelRestTime = 0.25f;  // seconds without a wheel tick that end a zoom
 
         /// <summary>Called once when the user takes over: stop whatever else drives the camera.</summary>
         public Action TakingOver;
+
+        /// <summary>
+        /// Called once per interaction that moved the camera, when it ends: every mouse button is up,
+        /// and the wheel has rested for WheelRestTime.
+        /// </summary>
+        public Action InteractionEnded;
 
         bool m_Active;
         Vector3 m_Pivot;
         float m_Distance;
         float m_Yaw, m_Pitch;
+        // The current interaction has moved the camera, and InteractionEnded is still to come.
+        bool m_Moved;
+        float m_LastWheelTime = float.NegativeInfinity;
+
+        /// <summary>The user is mid-interaction: a drag or zoom has moved the camera and not ended yet.</summary>
+        public bool Interacting => m_Moved;
 
         /// <summary>Hand the camera back: the next input takes over again from the pose it has then.</summary>
-        public void Release() => m_Active = false;
+        public void Release()
+        {
+            m_Active = false;
+            m_Moved = false;
+        }
+
+        /// <summary>
+        /// Take over from the pose the camera has now, orbiting <paramref name="pivot"/> at <paramref name="distance"/>
+        /// (a pose restored as it was saved): the next drag continues from there. TakingOver is not called.
+        /// </summary>
+        public void Resume(Vector3 pivot, float distance)
+        {
+            m_Pivot = pivot;
+            m_Distance = distance;
+            SetAnglesFromView();
+            m_Moved = false;
+            m_Active = true;
+        }
+
+        /// <summary>What the camera orbits: its own pivot once it has taken over, else the one the next drag would pick.</summary>
+        public (Vector3 pivot, float distance) CurrentPivot() => m_Active ? (m_Pivot, m_Distance) : FindPivot();
 
         void TakeOver()
         {
             TakingOver?.Invoke();
-            // Orbit around what the camera looks at: the first collider its centre ray hits, else the
-            // nearest rendered geometry (many scenes have no colliders where the camera looks).
-            m_Distance = Physics.Raycast(transform.position, transform.forward, out var hit, MaxPivotDistance)
+            (m_Pivot, m_Distance) = FindPivot();
+            SetAnglesFromView();
+            m_Active = true;
+        }
+
+        /// <summary>
+        /// Orbit around what the camera looks at: the first collider its centre ray hits, else the
+        /// nearest rendered geometry (many scenes have no colliders where the camera looks).
+        /// </summary>
+        (Vector3 pivot, float distance) FindPivot()
+        {
+            var distance = Physics.Raycast(transform.position, transform.forward, out var hit, MaxPivotDistance)
                 ? hit.distance
                 : RenderedPivotDistance();
-            m_Pivot = transform.position + transform.forward * m_Distance;
+            return (transform.position + transform.forward * distance, distance);
+        }
+
+        void SetAnglesFromView()
+        {
             // From the view direction, not eulerAngles: a pose set by Cinemachine can come back as
             // (180 - pitch, yaw + 180, 180), which would flip the view upside down on the first drag.
             var forward = transform.forward;
             m_Yaw = Mathf.Atan2(forward.x, forward.z) * Mathf.Rad2Deg;
             m_Pitch = Mathf.Clamp(-Mathf.Asin(Mathf.Clamp(forward.y, -1f, 1f)) * Mathf.Rad2Deg, -89f, 89f);
-            m_Active = true;
         }
 
         const float MaxPivotDistance = 500f;
@@ -77,9 +123,21 @@ namespace JpPipelineTest.ScenePreview
             if (mouse == null) return;
             var delta = mouse.delta.ReadValue();
             var scroll = mouse.scroll.ReadValue().y;
-            var dragging = delta != Vector2.zero && (mouse.leftButton.isPressed || mouse.rightButton.isPressed || mouse.middleButton.isPressed);
-            if (!dragging && scroll == 0) return;
+            var pressed = mouse.leftButton.isPressed || mouse.rightButton.isPressed || mouse.middleButton.isPressed;
+            var dragging = delta != Vector2.zero && pressed;
+            if (!dragging && scroll == 0)
+            {
+                // One end per interaction, however many drags and wheel ticks it took.
+                if (m_Moved && !pressed && Time.unscaledTime - m_LastWheelTime >= WheelRestTime)
+                {
+                    m_Moved = false;
+                    InteractionEnded?.Invoke();
+                }
+                return;
+            }
             if (!m_Active) TakeOver();
+            m_Moved = true;
+            if (scroll != 0) m_LastWheelTime = Time.unscaledTime;
 
             if (mouse.leftButton.isPressed && delta != Vector2.zero)
             {
