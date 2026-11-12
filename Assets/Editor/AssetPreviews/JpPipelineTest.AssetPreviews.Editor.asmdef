@@ -3,6 +3,7 @@
     "rootNamespace": "JpPipelineTest.AssetPreviews",
     "references": [
         "Unity.Pipeline",
+        "Unity.Pipeline.Attributes",
         "glTFast",
         "glTFast.Export",
         "IndusTrial.SceneSync.Editor"

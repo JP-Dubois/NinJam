@@ -3,6 +3,7 @@
     "rootNamespace": "JpPipelineTest.ScenePreview.Editor",
     "references": [
         "Unity.Pipeline",
+        "Unity.Pipeline.Attributes",
         "JpPipelineTest.ScenePreview"
     ],
     "includePlatforms": [
