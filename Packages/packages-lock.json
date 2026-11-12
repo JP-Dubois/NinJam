@@ -1,7 +1,7 @@
 {
   "dependencies": {
     "com.unity.ai.desktop": {
-      "version": "0.4.0-exp.3",
+      "version": "0.4.0-exp.4",
       "depth": 0,
       "source": "registry",
       "dependencies": {
@@ -245,7 +245,7 @@
       "url": "https://packages.unity.com"
     },
     "com.unity.pipeline": {
-      "version": "0.6.0-exp.1",
+      "version": "1.0.0",
       "depth": 0,
       "source": "registry",
       "dependencies": {

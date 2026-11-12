@@ -3,6 +3,7 @@
     "rootNamespace": "IndusTrial.SceneSync",
     "references": [
         "Unity.Pipeline",
+        "Unity.Pipeline.Attributes",
         "glTFast",
         "glTFast.Export",
         "Unity.Mathematics",
