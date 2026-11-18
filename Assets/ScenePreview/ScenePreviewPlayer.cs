@@ -40,6 +40,46 @@ namespace JpPipelineTest.ScenePreview
             // The player lives inside the dashboard: leave the keyboard to its search fields.
             WebGLInput.captureAllKeyboardInput = false;
 #endif
+            ApplyPreviewQuality();
+        }
+
+        // The quality level the preview shows scenes at. WebGL's default is the project's lowest (Mobile Low:
+        // half-resolution textures, small shadow maps), which misrepresents the scene.
+        const string PreviewQualityLevel = "PC High";
+
+        /// <summary>
+        /// Switch to PreviewQualityLevel, found by name (indices differ between projects), before any scene loads:
+        /// its URP asset becomes the active pipeline. Then full-resolution textures and the finest LODs, whatever it sets.
+        /// </summary>
+        static void ApplyPreviewQuality()
+        {
+            var level = Array.IndexOf(QualitySettings.names, PreviewQualityLevel);
+            if (level >= 0) QualitySettings.SetQualityLevel(level, true);
+            else Debug.LogWarning($"[ScenePreview] No \"{PreviewQualityLevel}\" quality level in this player; staying on \"{QualitySettings.names[QualitySettings.GetQualityLevel()]}\"");
+            QualitySettings.globalTextureMipmapLimit = 0;
+            QualitySettings.maximumLODLevel = 0;
+            QualitySettings.lodBias = 2f;
+        }
+
+        /// <summary>
+        /// One console line on what the loaded scene renders with: quality level, pipeline asset, its shadow map sizes
+        /// (by reflection: this assembly doesn't reference URP), and how many textures are loaded below full resolution.
+        /// </summary>
+        static void LogRenderQuality()
+        {
+            var pipeline = QualitySettings.renderPipeline ? QualitySettings.renderPipeline : UnityEngine.Rendering.GraphicsSettings.defaultRenderPipeline;
+            object Read(string property) => pipeline ? pipeline.GetType().GetProperty(property)?.GetValue(pipeline) : null;
+            var textures = 0;
+            var reduced = 0;
+            foreach (var texture in Resources.FindObjectsOfTypeAll<Texture2D>())
+            {
+                textures++;
+                if (texture.activeMipmapLimit > 0) reduced++;
+            }
+            Debug.Log($"[ScenePreview] quality \"{QualitySettings.names[QualitySettings.GetQualityLevel()]}\", pipeline {(pipeline ? pipeline.name : "none")}, " +
+                $"main light shadows {Read("mainLightShadowmapResolution")} px, additional light shadows {Read("additionalLightsShadowmapResolution")} px, " +
+                $"globalTextureMipmapLimit {QualitySettings.globalTextureMipmapLimit}, maximumLODLevel {QualitySettings.maximumLODLevel}, lodBias {QualitySettings.lodBias}, " +
+                $"textures below full resolution {reduced} of {textures}");
         }
 
         void Start() => Send("ready");
@@ -145,6 +185,7 @@ namespace JpPipelineTest.ScenePreview
 
             Send("cameras", JsonUtility.ToJson(new CameraList { names = m_VirtualCameras.ConvertAll(c => c.name).ToArray() }));
             ReleaseCursorLockers();
+            LogRenderQuality();
             Send("loaded", SceneManager.GetActiveScene().name, 1);
         }
 
