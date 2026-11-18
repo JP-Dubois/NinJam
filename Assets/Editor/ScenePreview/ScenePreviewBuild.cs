@@ -41,6 +41,7 @@ namespace JpPipelineTest.ScenePreview.Editor
             try
             {
                 EditorUserBuildSettings.SwitchActiveBuildTarget(BuildTargetGroup.WebGL, BuildTarget.WebGL);
+                EnsurePreviewQualityLevel();
                 EnsureBootScene();
                 WithPreviewSettings(() =>
                 {
@@ -218,6 +219,33 @@ namespace JpPipelineTest.ScenePreview.Editor
             index.scenes = index.scenes.Where(s => s.guid != guid).Prepend(entry).ToArray();
             File.WriteAllText(indexPath, JsonUtility.ToJson(index, true));
             return entry;
+        }
+
+        /// <summary>
+        /// The player switches to this quality level at startup (ScenePreviewPlayer.ApplyPreviewQuality). A level ships,
+        /// with its URP asset, only if WebGL isn't among its excluded platforms: check before building, without
+        /// changing QualitySettings.
+        /// </summary>
+        const string PreviewQualityLevel = "PC High";
+
+        static void EnsurePreviewQualityLevel()
+        {
+            var levels = new SerializedObject(AssetDatabase.LoadAllAssetsAtPath("ProjectSettings/QualitySettings.asset")[0]).FindProperty("m_QualitySettings");
+            for (var i = 0; i < levels.arraySize; i++)
+            {
+                var level = levels.GetArrayElementAtIndex(i);
+                if (level.FindPropertyRelative("name").stringValue != PreviewQualityLevel) continue;
+                var excluded = level.FindPropertyRelative("excludedTargetPlatforms");
+                for (var j = 0; j < excluded.arraySize; j++)
+                    if (excluded.GetArrayElementAtIndex(j).stringValue == "WebGL")
+                        throw new Exception($"Quality level \"{PreviewQualityLevel}\" excludes WebGL: the Scene Preview player wouldn't ship it");
+                var pipeline = level.FindPropertyRelative("customRenderPipeline").objectReferenceValue;
+                if (!pipeline)
+                    throw new Exception($"Quality level \"{PreviewQualityLevel}\" has no render pipeline asset");
+                Debug.Log($"[ScenePreview] the player ships quality level \"{PreviewQualityLevel}\" with {AssetDatabase.GetAssetPath(pipeline)}");
+                return;
+            }
+            throw new Exception($"There is no \"{PreviewQualityLevel}\" quality level for the Scene Preview player to switch to");
         }
 
         /// <summary>A scene with only the ScenePreview object, and a camera to clear the canvas until a scene loads.</summary>
