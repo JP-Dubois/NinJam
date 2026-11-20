@@ -289,6 +289,9 @@ namespace JpPipelineTest.ScenePreview.Editor
                 PlayerSettings.stripEngineCode = stripEngineCode;
                 if (stripping != ManagedStrippingLevel.Minimal) PlayerSettings.SetManagedStrippingLevel(webgl, stripping);
                 SetStripping(graphics, lightmapStripping, fogStripping);
+                // The build saved the project with the preview values above: write the restored ones back, or
+                // ProjectSettings.asset keeps the preview's on disk. (SaveAssetIfDirty doesn't reach PlayerSettings.)
+                AssetDatabase.SaveAssets();
             }
         }
 
