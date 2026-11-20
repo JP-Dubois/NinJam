@@ -42,96 +42,12 @@ Material:
         m_Texture: {fileID: 0}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
-    - _Cubemap_1:
-        m_Texture: {fileID: 8900000, guid: 9ef2f462ad6c4cc44bdd8012b0e3bd59, type: 3}
-        m_Scale: {x: 1, y: 1}
-        m_Offset: {x: 0, y: 0}
-    - _Cubemap_2:
-        m_Texture: {fileID: 8900000, guid: 878b5652dd935444a830095641ebce91, type: 3}
-        m_Scale: {x: 1, y: 1}
-        m_Offset: {x: 0, y: 0}
-    - _Cubemap_3:
-        m_Texture: {fileID: 8900000, guid: 97f2054dd792c9a44a569f9f7642730c, type: 3}
-        m_Scale: {x: 1, y: 1}
-        m_Offset: {x: 0, y: 0}
-    - _Cubemap_4:
-        m_Texture: {fileID: 8900000, guid: e144ce6cc4cd8c149bfd4aa90d40873d, type: 3}
-        m_Scale: {x: 1, y: 1}
-        m_Offset: {x: 0, y: 0}
-    - _Cubemap_5:
-        m_Texture: {fileID: 8900000, guid: 1404d7edab7ded14eb9d0f0cec7777c8, type: 3}
-        m_Scale: {x: 1, y: 1}
-        m_Offset: {x: 0, y: 0}
-    - _Foam_Texture:
-        m_Texture: {fileID: 2800000, guid: c1ffc8426b5bc5a4091b8607f88701e5, type: 3}
-        m_Scale: {x: 1, y: 1}
-        m_Offset: {x: 0, y: 0}
     - _Foam_Texture_1:
         m_Texture: {fileID: 0}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _Normal_Map:
         m_Texture: {fileID: 2800000, guid: dd444bbd1a5706d44a4dd972e16eeb37, type: 3}
-        m_Scale: {x: 1, y: 1}
-        m_Offset: {x: 0, y: 0}
-    - _PlanarReflectionTexture:
-        m_Texture: {fileID: 2800000, guid: 5be22e48a336f5944956e4687556fba5, type: 3}
-        m_Scale: {x: 1, y: 1}
-        m_Offset: {x: 0, y: 0}
-    - _SampleCubemap_200f303bc9534f5787e208d6aea928b8_Cube_1:
-        m_Texture: {fileID: 8900000, guid: ae447dc35abc10049a6de2f435c239e6, type: 3}
-        m_Scale: {x: 1, y: 1}
-        m_Offset: {x: 0, y: 0}
-    - _SampleReflectedCubemap_07f6a5501d2841abb7db34d50f2a17d0_Cube_1:
-        m_Texture: {fileID: 8900000, guid: ae447dc35abc10049a6de2f435c239e6, type: 3}
-        m_Scale: {x: 1, y: 1}
-        m_Offset: {x: 0, y: 0}
-    - _SampleReflectedCubemap_196dd0cd4d634060ab4614efd5df0599_Cube_1:
-        m_Texture: {fileID: 8900000, guid: 9ef2f462ad6c4cc44bdd8012b0e3bd59, type: 3}
-        m_Scale: {x: 1, y: 1}
-        m_Offset: {x: 0, y: 0}
-    - _SampleReflectedCubemap_3151ae8034fb4f07a7eaa8c241d83f96_Cube_1:
-        m_Texture: {fileID: 8900000, guid: ce811ebe2ec05d24d8cebe0b3649df70, type: 3}
-        m_Scale: {x: 1, y: 1}
-        m_Offset: {x: 0, y: 0}
-    - _SampleReflectedCubemap_6d862d125949452586a5759c41447890_Cube_1:
-        m_Texture: {fileID: 8900000, guid: ae447dc35abc10049a6de2f435c239e6, type: 3}
-        m_Scale: {x: 1, y: 1}
-        m_Offset: {x: 0, y: 0}
-    - _SampleReflectedCubemap_7f88e7ac5e2b42bda858782f1ff9fa0c_Cube_1:
-        m_Texture: {fileID: 8900000, guid: 9ef2f462ad6c4cc44bdd8012b0e3bd59, type: 3}
-        m_Scale: {x: 1, y: 1}
-        m_Offset: {x: 0, y: 0}
-    - _SampleReflectedCubemap_87a9ff741c7a477b8f543ff7880be46d_Cube_1:
-        m_Texture: {fileID: 8900000, guid: 878b5652dd935444a830095641ebce91, type: 3}
-        m_Scale: {x: 1, y: 1}
-        m_Offset: {x: 0, y: 0}
-    - _SampleReflectedCubemap_8abc176426754854a274899c19ad8d15_Cube_1:
-        m_Texture: {fileID: 8900000, guid: e144ce6cc4cd8c149bfd4aa90d40873d, type: 3}
-        m_Scale: {x: 1, y: 1}
-        m_Offset: {x: 0, y: 0}
-    - _SampleReflectedCubemap_90a39fedab9d467c8a0ed5ee6ed6f2ee_Cube_1:
-        m_Texture: {fileID: 8900000, guid: 1404d7edab7ded14eb9d0f0cec7777c8, type: 3}
-        m_Scale: {x: 1, y: 1}
-        m_Offset: {x: 0, y: 0}
-    - _SampleReflectedCubemap_b082c67868624526b85c2f1cbd730d74_Cube_1:
-        m_Texture: {fileID: 8900000, guid: bfbe0b7695664e64289920f0b14d97a8, type: 3}
-        m_Scale: {x: 1, y: 1}
-        m_Offset: {x: 0, y: 0}
-    - _SampleReflectedCubemap_bb4773bba88643d49911b369219cff46_Cube_1:
-        m_Texture: {fileID: 8900000, guid: 1404d7edab7ded14eb9d0f0cec7777c8, type: 3}
-        m_Scale: {x: 1, y: 1}
-        m_Offset: {x: 0, y: 0}
-    - _SampleReflectedCubemap_d7bf80fe768f4f7287114786312debd3_Cube_1:
-        m_Texture: {fileID: 8900000, guid: 1404d7edab7ded14eb9d0f0cec7777c8, type: 3}
-        m_Scale: {x: 1, y: 1}
-        m_Offset: {x: 0, y: 0}
-    - _SampleReflectedCubemap_e5bf66bedf174402be9cd4e2497a0de1_Cube_1:
-        m_Texture: {fileID: 8900000, guid: 5f53d4bf882c84a42acc323f8a718095, type: 3}
-        m_Scale: {x: 1, y: 1}
-        m_Offset: {x: 0, y: 0}
-    - _SampleTexture2D_bb8cfbcaeb544062b5890d43d7c2033e_Texture_1:
-        m_Texture: {fileID: 2800000, guid: bc1b397dbfe613e4db1f1d4183082429, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - unity_Lightmaps:

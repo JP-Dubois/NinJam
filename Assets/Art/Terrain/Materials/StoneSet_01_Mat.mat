@@ -65,10 +65,6 @@ Material:
         m_Texture: {fileID: 2800000, guid: 35f01968508b44c4f8a5baf23b62a92d, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
-    - _MetallicGlossMap:
-        m_Texture: {fileID: 2800000, guid: 49c1878dfa541274e81a741e9bf3b744, type: 3}
-        m_Scale: {x: 1, y: 1}
-        m_Offset: {x: 0, y: 0}
     - _MetallicMap:
         m_Texture: {fileID: 2800000, guid: 953f02fc59e0a5d4f8ae211a8531883a, type: 3}
         m_Scale: {x: 1, y: 1}
@@ -83,10 +79,6 @@ Material:
         m_Offset: {x: 0, y: 0}
     - _NormalMap:
         m_Texture: {fileID: 2800000, guid: 34a875fb82942bd4b88b005e6842cb80, type: 3}
-        m_Scale: {x: 1, y: 1}
-        m_Offset: {x: 0, y: 0}
-    - _OcclusionMap:
-        m_Texture: {fileID: 2800000, guid: 2cbbd614f5e8f0e4ca1f8e0f1b6bd30b, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _ParallaxMap:
