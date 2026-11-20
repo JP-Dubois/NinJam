@@ -1,0 +1,19 @@
+{
+    "name": "JpPipelineTest.PipelineIntake.Editor",
+    "rootNamespace": "JpPipelineTest.PipelineIntake",
+    "references": [
+        "Unity.Pipeline",
+        "Unity.Pipeline.Attributes"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": false,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
