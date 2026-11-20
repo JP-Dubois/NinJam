@@ -107,3 +107,7 @@ InitTestScene*.unity*
 
 # Auto-generated cache in Assets folder
 /[Aa]ssets/[Ss]ceneDependencyCache*
+
+# Staging folder for files sent from Blender (UP Dashboard intake); never committed
+/Assets/_Intake/
+/Assets/_Intake.meta
