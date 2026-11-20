@@ -87,6 +87,30 @@ namespace JpPipelineTest.ScenePreview.Editor
             return new { entry.guid, entry.name, entry.version, unsavedChanges = scene.isDirty };
         }
 
+        [CliCommand("scene_preview_bundle_path", "Build a saved scene, by path, into a WebGL AssetBundle for the UP Dashboard's Scene Preview web player, without opening it or touching the Editor's open scenes. Returns its guid and version.")]
+        static object BundleScenePath(
+            [CliArg("path", "Scene asset path under Assets/, e.g. Assets/_Intake/_Review/abc123/Stage.unity")] string path)
+        {
+            if (string.IsNullOrWhiteSpace(path)) throw new ArgumentException("path is required: a scene under Assets/, e.g. Assets/_Intake/_Review/abc123/Stage.unity");
+            path = path.Replace('\\', '/');
+            if (!path.StartsWith("Assets/", StringComparison.Ordinal) || path.Split('/').Contains(".."))
+                throw new ArgumentException($"{path} is not under Assets/");
+            if (!path.EndsWith(".unity", StringComparison.OrdinalIgnoreCase))
+                throw new ArgumentException($"{path} is not a scene (.unity)");
+            if (!File.Exists(path)) throw new ArgumentException($"No scene at {path}");
+
+            // A scene written while the Editor wasn't looking (e.g. a review stage) isn't imported yet: import its
+            // folder, which holds the dependencies written with it. Scoped to that folder, so no script recompile.
+            if (string.IsNullOrEmpty(AssetDatabase.AssetPathToGUID(path, AssetPathToGUIDOptions.OnlyExistingAssets)))
+                AssetDatabase.ImportAsset(Path.GetDirectoryName(path).Replace('\\', '/'), ImportAssetOptions.ImportRecursive);
+            if (string.IsNullOrEmpty(AssetDatabase.AssetPathToGUID(path, AssetPathToGUIDOptions.OnlyExistingAssets)))
+                throw new ArgumentException($"{path} could not be imported as an asset");
+
+            // Built from the file: the scene isn't opened, and the active and open scenes stay as they are.
+            var entry = BuildBundle(path);
+            return new { entry.guid, entry.name, entry.version };
+        }
+
         /// <summary>Model assets the web player can place (Swap in ScenePreviewPlayer.cs).</summary>
         static readonly string[] k_PlaceableExtensions = { ".prefab", ".fbx", ".obj", ".blend" };
         static string AssetDirectory => Path.GetFullPath($"{Root}/assets");
