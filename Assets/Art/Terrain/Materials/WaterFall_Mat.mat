@@ -25,10 +25,6 @@ Material:
   m_SavedProperties:
     serializedVersion: 3
     m_TexEnvs:
-    - _Foam_Texture:
-        m_Texture: {fileID: 2800000, guid: c1ffc8426b5bc5a4091b8607f88701e5, type: 3}
-        m_Scale: {x: 1, y: 1}
-        m_Offset: {x: 0, y: 0}
     - _Normal_Map:
         m_Texture: {fileID: 2800000, guid: dd444bbd1a5706d44a4dd972e16eeb37, type: 3}
         m_Scale: {x: 1, y: 1}
